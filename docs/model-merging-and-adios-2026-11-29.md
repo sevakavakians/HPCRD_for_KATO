@@ -287,6 +287,7 @@ What sections 3 and 7.5 show to work on these sentences is narrower and more loc
 | The runs on KATO | `experiments/results/merging_on_kato_*_2026-11-29.json` |
 | The yardsticks | `experiments/yardsticks.py`, `experiments/results/yardsticks_2026-11-29.json` |
 | Tests | `tests/test_merging.py`, `test_chart.py`, `test_formal_languages.py`, `test_merging_on_kato.py`, `test_adios_reference.py`, `test_merging_probe.py`, `test_yardsticks.py` |
+| Pull request | [#5](https://github.com/sevakavakians/HPCRD_for_KATO/pull/5), a draft on top of #4 |
 
 221 tests pass in-process; one of them needs the built ADIOS program and is skipped without it. The 46 that say the same of the in-process node and of a running KATO service pass through the service (KATO at `f32bac0`).
 
