@@ -111,7 +111,7 @@ def shape(grammar):
             'rules for sentences': len(rules),
             'rules that more than one sentence uses': sum(1 for count in rules.values() if count > 1),
             'the start symbol inside a rule': START in grammar.uses,
-            'steps': len(grammar.steps), 'merges': merges, 'chunks made': len(grammar.steps) - merges,
+            'steps': len(grammar.steps), 'merges': merges, 'chunk steps': len(grammar.steps) - merges,
             'merges of two units that nothing brought together': grammar.blind,
             'description length, bits': round(grammar.description_length()),
             'log probability of the counts, bits': round(grammar.log_evidence())}
@@ -164,6 +164,35 @@ def as_it_arrives(data, weight, wait=20, **settings):
                        'second half': measure(data, final, half), 'by kind': by_kind(data, final)}}
 
 
+def on_kato(data, weight=1.0, lookahead=2):
+    """The same search with the grammar in a KATO node, beside the search without KATO: are the steps the same?"""
+    from hpcrd.merging_on_kato import KatoGrammar            # needs a KATO checkout; the rest of this script does not
+
+    plain = Grammar(weight=weight, **SETTINGS)
+    kato = KatoGrammar('grammar', weight=weight, **SETTINGS)
+    began = time.time()
+    for tokens, _slots in data:
+        plain.incorporate(tokens)
+    plain.climb(lookahead=lookahead)
+    between = time.time()
+    for tokens, _slots in data:
+        kato.incorporate(tokens)
+    taken_in = (kato.learned, kato.asked)
+    kato.climb(lookahead=lookahead)
+    seconds = time.time() - between
+    first = next((i for i, (a, b) in enumerate(zip(plain.steps, kato.steps)) if a != b), None)
+    return {'sentences': len(data), 'weight': weight,
+            'steps without KATO': len(plain.steps), 'steps with the grammar in KATO': len(kato.steps),
+            'the same steps in the same order': plain.steps == kato.steps, 'first step that differs': first,
+            'the same productions and counts': plain.rules == kato.rules and plain.words == kato.words,
+            'the grammar read back from KATO is the grammar': kato.read_back() == kato.as_symbols(),
+            'pairs KATO reports at the end equal the index kept without KATO': dict(kato.near) == dict(plain.near),
+            'productions at the end': len(kato.stored), 'patterns learned while taking the sentences in': taken_in[0],
+            'patterns learned in all': kato.learned, 'patterns retired': kato.retirements,
+            'retired patterns brought back': kato.revived, 'predictions asked for': kato.asked,
+            'seconds without KATO': round(between - began, 1), 'seconds with the grammar in KATO': round(seconds, 1)}
+
+
 def line(result):
     places, either = result['class places'], result['units of either kind']
     return (f"exactly one class place {places['values that are exactly one variable']:4d} ({100 * places['share']:4.1f}%) | "
@@ -179,6 +208,8 @@ def main():
     parser.add_argument('--arriving', type=float, nargs='*', default=[], help='weights to run one sentence at a time as well')
     parser.add_argument('--shared', type=float, nargs='*', default=[],
                         help='weights to run with merges only of units that something in the grammar brings together (not the published search)')
+    parser.add_argument('--kato', type=int, default=0,
+                        help='run the first N sentences with the grammar in a KATO node too and compare the steps (KATO_REPO must be set; with KATO_API, a running service)')
     parser.add_argument('--save')
     args = parser.parse_args()
     data_dir = pathlib.Path(args.data).resolve()
@@ -195,13 +226,22 @@ def main():
         if args.save:
             pathlib.Path(args.save).write_text(json.dumps(saved, indent=1, sort_keys=True) + '\n')
 
+    if args.kato:
+        import os
+        where = 'through a KATO service' if os.environ.get('KATO_API') else 'in-process'
+        result = saved[f'the grammar in a KATO node, {where}'] = on_kato(data[:args.kato])
+        print(f"\nthe first {args.kato} sentences with the grammar in a KATO node, {where}")
+        for name, value in result.items():
+            print(f"  {name:66s} {value}")
+        keep()
+
     print('\nall at once')
     for weight in args.weights:
         _grammar, _spans, result = all_at_once(data, weight)
         saved['all at once'][str(weight)] = result
         g = result['grammar']
         print(f"  weight {weight:<8} {g['merges']:5d} merges ({g['merges of two units that nothing brought together']:5d} that nothing brought together), "
-              f"{g['chunks made']:4d} chunks | {g['classes']:4d} classes, largest {g['largest class']:4d} | {g['rules for sentences']:4d} rules | "
+              f"{g['chunk steps']:4d} chunk steps | {g['classes']:4d} classes, largest {g['largest class']:4d} | {g['rules for sentences']:4d} rules | "
               f"{line(result['all sentences'])} | second half {100 * result['second half']['class places']['share']:4.1f}% | {result['seconds']:.0f} s", flush=True)
         keep()
     if saved['all at once']:
@@ -222,7 +262,7 @@ def main():
         _grammar, _spans, result = all_at_once(data, weight, blind_merges=False)
         saved['all at once, merging only units that share a place'][str(weight)] = result
         g = result['grammar']
-        print(f"  weight {weight:<8} {g['merges']:5d} merges, {g['chunks made']:4d} chunks | {g['classes']:4d} classes, largest {g['largest class']:4d} | "
+        print(f"  weight {weight:<8} {g['merges']:5d} merges, {g['chunk steps']:4d} chunk steps | {g['classes']:4d} classes, largest {g['largest class']:4d} | "
               f"{g['rules for sentences']:4d} rules | {line(result['all sentences'])} | second half "
               f"{100 * result['second half']['class places']['share']:4.1f}% | {result['seconds']:.0f} s", flush=True)
         keep()
@@ -232,7 +272,7 @@ def main():
         _grammar, _arrived, result = as_it_arrives(data, weight)
         saved['as it arrives'][str(weight)] = result
         g = result['grammar']
-        print(f"  {g['merges']} merges ({g['merges of two units that nothing brought together']} that nothing brought together), {g['chunks made']} chunks | "
+        print(f"  {g['merges']} merges ({g['merges of two units that nothing brought together']} that nothing brought together), {g['chunk steps']} chunk steps | "
               f"{g['classes']} classes | {100 * result['sentences the grammar derived before they were taken in']:.1f}% of sentences derived before they were taken in | {result['seconds']:.0f} s")
         print(f"  as the sentence arrived: {line(result['as the sentence arrived']['all sentences'])} | second half {100 * result['as the sentence arrived']['second half']['class places']['share']:4.1f}%")
         print(f"  at the end:              {line(result['at the end']['all sentences'])} | second half {100 * result['at the end']['second half']['class places']['share']:4.1f}%", flush=True)

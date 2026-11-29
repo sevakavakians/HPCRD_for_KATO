@@ -1,0 +1,115 @@
+{
+ "by kind": {
+  "city": {
+   "one word long": 0.544,
+   "values": 349
+  },
+  "cuisine": {
+   "one word long": 0.78,
+   "values": 227
+  },
+  "date": {
+   "one word long": 0.024,
+   "values": 165
+  },
+  "restaurant_name": {
+   "one word long": 0.329,
+   "values": 146
+  },
+  "time": {
+   "one word long": 0.0,
+   "values": 420
+  },
+  "title": {
+   "one word long": 0.173,
+   "values": 81
+  }
+ },
+ "rules": {
+  "a word that occurs at most 1 time is a variable": {
+   "all sentences": {
+    "share": 0.053,
+    "values": 1388,
+    "values inside a longer variable": 0.0,
+    "values that are exactly one variable": 74,
+    "variables marked": 511,
+    "variables that are exactly a value": 0.145
+   },
+   "second half": {
+    "share": 0.076,
+    "values": 766,
+    "values inside a longer variable": 0.0,
+    "values that are exactly one variable": 58,
+    "variables marked": 350,
+    "variables that are exactly a value": 0.166
+   }
+  },
+  "a word that occurs at most 20 times is a variable": {
+   "all sentences": {
+    "share": 0.293,
+    "values": 1388,
+    "values inside a longer variable": 0.0,
+    "values that are exactly one variable": 407,
+    "variables marked": 3368,
+    "variables that are exactly a value": 0.121
+   },
+   "second half": {
+    "share": 0.251,
+    "values": 766,
+    "values inside a longer variable": 0.0,
+    "values that are exactly one variable": 192,
+    "variables marked": 1829,
+    "variables that are exactly a value": 0.105
+   }
+  },
+  "a word that occurs at most 5 times is a variable": {
+   "all sentences": {
+    "share": 0.161,
+    "values": 1388,
+    "values inside a longer variable": 0.0,
+    "values that are exactly one variable": 224,
+    "variables marked": 1476,
+    "variables that are exactly a value": 0.152
+   },
+   "second half": {
+    "share": 0.162,
+    "values": 766,
+    "values inside a longer variable": 0.0,
+    "values that are exactly one variable": 124,
+    "variables marked": 872,
+    "variables that are exactly a value": 0.142
+   }
+  },
+  "every word is a variable": {
+   "all sentences": {
+    "share": 0.312,
+    "values": 1388,
+    "values inside a longer variable": 0.0,
+    "values that are exactly one variable": 433,
+    "variables marked": 30373,
+    "variables that are exactly a value": 0.014
+   },
+   "second half": {
+    "share": 0.269,
+    "values": 766,
+    "values inside a longer variable": 0.0,
+    "values that are exactly one variable": 206,
+    "variables marked": 15403,
+    "variables that are exactly a value": 0.013
+   }
+  }
+ },
+ "sentences": 3873,
+ "values": 1388,
+ "values by number of words": {
+  "1": 433,
+  "2": 433,
+  "3": 185,
+  "4": 203,
+  "5": 8,
+  "6": 108,
+  "7": 16,
+  "9": 2
+ },
+ "words": 30373
+}

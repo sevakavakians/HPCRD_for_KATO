@@ -9,7 +9,7 @@ What KATO does here:
                            it expands to, one symbol an event. A unit's symbol is `S` for the start
                            symbol, the word itself for a unit that stands for one word and was never
                            merged, and `VAR|n` for every other unit, a chunk or a class. A class's
-                           words are patterns too: `VAR|n`, then the word in quotes.
+                           words are patterns too: `VAR|n`, then `WORD|` and the word.
     finds the candidates   The merges worth trying first are of two units that stand in the same
                            place of two productions that are otherwise the same. Shown a production,
                            KATO's prediction lists the productions near it, and for each one `missing`
@@ -39,7 +39,7 @@ from .alignment import read
 from .kato_node import Node, bare
 from .merging import START, Grammar, pre
 
-VAR = 'VAR|'
+VAR, WORD = 'VAR|', 'WORD|'
 
 
 class KatoGrammar(Grammar):
@@ -77,7 +77,7 @@ class KatoGrammar(Grammar):
                 out[(lhs, rhs)] = (symbols[lhs],) + tuple(symbols[symbol] for symbol in rhs)
             if symbols[lhs].startswith(VAR) or lhs == START:
                 for terminal in sorted(self.words.get(lhs, {})):
-                    out[(lhs, f'"{terminal}"')] = (symbols[lhs], f'"{terminal}"')
+                    out[(lhs, f'"{terminal}"')] = (symbols[lhs], WORD + terminal)
         return out, symbols
 
     # -- the node ---------------------------------------------------------------------------------
@@ -145,7 +145,7 @@ class KatoGrammar(Grammar):
                 theirs = self.content[other]
                 if mine < theirs:                                     # each pair of productions once
                     place = next(i for i, (a, b) in enumerate(zip(mine, theirs)) if a != b)
-                    if mine[place] in named and theirs[place] in named:   # two units, not two quoted words
+                    if mine[place] in named and theirs[place] in named:   # two units, not two of a class's words
                         near[self._pair(named[mine[place]], named[theirs[place]])] += 1
         for lhs, productions in self.rules.items():
             for rhs in productions:
@@ -156,7 +156,7 @@ class KatoGrammar(Grammar):
     # -- the steps, each followed by the node -----------------------------------------------------
     def incorporate(self, tokens, count=1):
         for token in tokens:
-            if token == 'S' or token.startswith(VAR) or token.startswith('"'):
+            if token == 'S' or token.startswith(VAR) or token.startswith(WORD):
                 raise ValueError(f"a word that reads as a unit's symbol: {token!r}")
         out = super().incorporate(tokens, count)
         self.reconcile()
@@ -182,8 +182,8 @@ class KatoGrammar(Grammar):
         rules, words = {}, {}
         for production, name in self.stored.items():
             symbols = [event[0] for event in self.node.pattern(name)]
-            if symbols[1].startswith('"'):
-                words.setdefault(symbols[0], set()).add(symbols[1].strip('"'))
+            if symbols[1].startswith(WORD):
+                words.setdefault(symbols[0], set()).add(symbols[1][len(WORD):])
             else:
                 rules.setdefault(symbols[0], set()).add(tuple(symbols[1:]))
         return rules, words

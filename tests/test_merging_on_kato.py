@@ -39,9 +39,16 @@ def test_the_counts_are_the_modules_not_katos():
 
 
 def test_a_word_that_reads_as_a_units_symbol_is_refused():
-    for token in ('S', 'VAR|3', '"a"'):
+    for token in ('S', 'VAR|3', 'WORD|a'):
         with pytest.raises(ValueError):
             KatoGrammar().incorporate(['go', token])
+
+
+def test_any_other_word_is_taken_as_it_is():
+    g = kato_grammar_of([(('say', '"', 'hi', '"', '|'), 1), (('say', '"', 'yo', '"', '|'), 1)], lexical_merging=True)
+    g.merge(pre('hi'), pre('yo'))
+    symbol = g.symbol(pre('hi'))
+    assert g.read_back() == ({'S': {('say', '"', symbol, '"', '|')}}, {symbol: {'hi', 'yo'}})
 
 
 def test_kato_reports_the_pairs_that_stand_in_one_place():
