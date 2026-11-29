@@ -1,0 +1,675 @@
+{
+ "languages": {
+  "(ab)^n": {
+   "runs": {
+    "beam, width 3, holding 6": {
+     "nonterminals": 3,
+     "productions of the start symbol": 2,
+     "result": "the target grammar",
+     "seconds": 0.02,
+     "steps": 6
+    },
+    "beam, width 4, holding 8": {
+     "nonterminals": 3,
+     "productions of the start symbol": 2,
+     "result": "the target grammar",
+     "seconds": 0.03,
+     "steps": 6
+    },
+    "best first, looking 1 ahead": {
+     "nonterminals": 4,
+     "productions of the start symbol": 5,
+     "result": "too narrow: 2 of the target's 7 strings to 14 terminals are not derived",
+     "seconds": 0.0,
+     "steps": 1
+    },
+    "best first, looking 2 ahead": {
+     "nonterminals": 4,
+     "productions of the start symbol": 5,
+     "result": "too narrow: 2 of the target's 7 strings to 14 terminals are not derived",
+     "seconds": 0.0,
+     "steps": 1
+    },
+    "best first, looking 3 ahead": {
+     "nonterminals": 5,
+     "productions of the start symbol": 3,
+     "result": "another grammar for the same strings (checked to 14 terminals)",
+     "seconds": 0.0,
+     "steps": 4
+    },
+    "best first, looking 5 ahead": {
+     "nonterminals": 5,
+     "productions of the start symbol": 3,
+     "result": "another grammar for the same strings (checked to 14 terminals)",
+     "seconds": 0.0,
+     "steps": 4
+    },
+    "two levels, looking 1 ahead": {
+     "nonterminals": 4,
+     "productions of the start symbol": 5,
+     "result": "too narrow: 2 of the target's 7 strings to 14 terminals are not derived",
+     "seconds": 0.0,
+     "steps": 1
+    },
+    "two levels, looking 2 ahead": {
+     "nonterminals": 3,
+     "productions of the start symbol": 2,
+     "result": "the target grammar",
+     "seconds": 0.0,
+     "steps": 6
+    },
+    "two levels, looking 3 ahead": {
+     "nonterminals": 3,
+     "productions of the start symbol": 2,
+     "result": "the target grammar",
+     "seconds": 0.0,
+     "steps": 6
+    },
+    "two levels, looking 5 ahead": {
+     "nonterminals": 3,
+     "productions of the start symbol": 2,
+     "result": "the target grammar",
+     "seconds": 0.0,
+     "steps": 6
+    }
+   },
+   "sample counts": [
+    33,
+    8,
+    4,
+    3,
+    2
+   ],
+   "strings the rule gives": 5,
+   "the table's number of sample strings": 5,
+   "the table's search": "best first"
+  },
+  "Addition strings": {
+   "runs": {
+    "beam, width 3, holding 6": {
+     "nonterminals": 7,
+     "productions of the start symbol": 9,
+     "result": "too narrow: 2288 of the target's 2320 strings to 11 terminals are not derived",
+     "seconds": 0.1,
+     "steps": 7
+    },
+    "beam, width 4, holding 8": {
+     "nonterminals": 7,
+     "productions of the start symbol": 9,
+     "result": "too narrow: 2288 of the target's 2320 strings to 11 terminals are not derived",
+     "seconds": 0.15,
+     "steps": 7
+    },
+    "best first, looking 1 ahead": {
+     "nonterminals": 6,
+     "productions of the start symbol": 14,
+     "result": "too narrow: 1592 of the target's 2320 strings to 11 terminals are not derived",
+     "seconds": 0.0,
+     "steps": 2
+    },
+    "best first, looking 2 ahead": {
+     "nonterminals": 6,
+     "productions of the start symbol": 11,
+     "result": "too narrow: 1592 of the target's 2320 strings to 11 terminals are not derived",
+     "seconds": 0.0,
+     "steps": 6
+    },
+    "best first, looking 3 ahead": {
+     "nonterminals": 7,
+     "productions of the start symbol": 6,
+     "result": "another grammar for the same strings (checked to 11 terminals)",
+     "seconds": 0.0,
+     "steps": 11
+    },
+    "best first, looking 5 ahead": {
+     "nonterminals": 7,
+     "productions of the start symbol": 6,
+     "result": "another grammar for the same strings (checked to 11 terminals)",
+     "seconds": 0.0,
+     "steps": 11
+    },
+    "two levels, looking 1 ahead": {
+     "nonterminals": 6,
+     "productions of the start symbol": 11,
+     "result": "too narrow: 1592 of the target's 2320 strings to 11 terminals are not derived",
+     "seconds": 0.0,
+     "steps": 6
+    },
+    "two levels, looking 2 ahead": {
+     "nonterminals": 7,
+     "productions of the start symbol": 6,
+     "result": "another grammar for the same strings (checked to 11 terminals)",
+     "seconds": 0.0,
+     "steps": 11
+    },
+    "two levels, looking 3 ahead": {
+     "nonterminals": 7,
+     "productions of the start symbol": 6,
+     "result": "another grammar for the same strings (checked to 11 terminals)",
+     "seconds": 0.0,
+     "steps": 11
+    },
+    "two levels, looking 5 ahead": {
+     "nonterminals": 7,
+     "productions of the start symbol": 6,
+     "result": "another grammar for the same strings (checked to 11 terminals)",
+     "seconds": 0.0,
+     "steps": 11
+    }
+   },
+   "sample counts": [
+    16,
+    16,
+    4,
+    4,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "strings the rule gives": 24,
+   "the table's number of sample strings": 23,
+   "the table's search": "beam, width 4"
+  },
+  "Parentheses": {
+   "runs": {
+    "beam, width 3, holding 6": {
+     "nonterminals": 3,
+     "productions of the start symbol": 3,
+     "result": "the target grammar",
+     "seconds": 0.05,
+     "steps": 8
+    },
+    "beam, width 4, holding 8": {
+     "nonterminals": 3,
+     "productions of the start symbol": 3,
+     "result": "the target grammar",
+     "seconds": 0.07,
+     "steps": 8
+    },
+    "best first, looking 1 ahead": {
+     "nonterminals": 3,
+     "productions of the start symbol": 8,
+     "result": "too narrow: 52 of the target's 196 strings to 12 terminals are not derived",
+     "seconds": 0.0,
+     "steps": 2
+    },
+    "best first, looking 2 ahead": {
+     "nonterminals": 3,
+     "productions of the start symbol": 5,
+     "result": "another grammar for the same strings (checked to 12 terminals)",
+     "seconds": 0.0,
+     "steps": 4
+    },
+    "best first, looking 3 ahead": {
+     "nonterminals": 3,
+     "productions of the start symbol": 5,
+     "result": "another grammar for the same strings (checked to 12 terminals)",
+     "seconds": 0.0,
+     "steps": 4
+    },
+    "best first, looking 5 ahead": {
+     "nonterminals": 5,
+     "productions of the start symbol": 2,
+     "result": "another grammar for the same strings (checked to 12 terminals)",
+     "seconds": 0.0,
+     "steps": 13
+    },
+    "two levels, looking 1 ahead": {
+     "nonterminals": 3,
+     "productions of the start symbol": 5,
+     "result": "another grammar for the same strings (checked to 12 terminals)",
+     "seconds": 0.0,
+     "steps": 4
+    },
+    "two levels, looking 2 ahead": {
+     "nonterminals": 3,
+     "productions of the start symbol": 5,
+     "result": "another grammar for the same strings (checked to 12 terminals)",
+     "seconds": 0.0,
+     "steps": 4
+    },
+    "two levels, looking 3 ahead": {
+     "nonterminals": 5,
+     "productions of the start symbol": 2,
+     "result": "another grammar for the same strings (checked to 12 terminals)",
+     "seconds": 0.0,
+     "steps": 13
+    },
+    "two levels, looking 5 ahead": {
+     "nonterminals": 5,
+     "productions of the start symbol": 2,
+     "result": "another grammar for the same strings (checked to 12 terminals)",
+     "seconds": 0.01,
+     "steps": 13
+    }
+   },
+   "sample counts": [
+    30,
+    10,
+    3,
+    3,
+    1,
+    1,
+    1,
+    1
+   ],
+   "strings the rule gives": 8,
+   "the table's number of sample strings": 8,
+   "the table's search": "best first"
+  },
+  "Shape grammar": {
+   "runs": {
+    "beam, width 3, holding 6": {
+     "nonterminals": 7,
+     "productions of the start symbol": 1,
+     "result": "another grammar for the same strings (checked to 10 terminals)",
+     "seconds": 0.17,
+     "steps": 16
+    },
+    "beam, width 4, holding 8": {
+     "nonterminals": 6,
+     "productions of the start symbol": 2,
+     "result": "the target grammar",
+     "seconds": 0.25,
+     "steps": 15
+    },
+    "best first, looking 1 ahead": {
+     "nonterminals": 6,
+     "productions of the start symbol": 12,
+     "result": "too narrow: 76 of the target's 88 strings to 10 terminals are not derived",
+     "seconds": 0.0,
+     "steps": 1
+    },
+    "best first, looking 2 ahead": {
+     "nonterminals": 6,
+     "productions of the start symbol": 12,
+     "result": "too narrow: 76 of the target's 88 strings to 10 terminals are not derived",
+     "seconds": 0.0,
+     "steps": 1
+    },
+    "best first, looking 3 ahead": {
+     "nonterminals": 7,
+     "productions of the start symbol": 5,
+     "result": "too narrow: 46 of the target's 88 strings to 10 terminals are not derived",
+     "seconds": 0.0,
+     "steps": 10
+    },
+    "best first, looking 5 ahead": {
+     "nonterminals": 8,
+     "productions of the start symbol": 3,
+     "result": "another grammar for the same strings (checked to 10 terminals)",
+     "seconds": 0.0,
+     "steps": 15
+    },
+    "two levels, looking 1 ahead": {
+     "nonterminals": 6,
+     "productions of the start symbol": 12,
+     "result": "too narrow: 76 of the target's 88 strings to 10 terminals are not derived",
+     "seconds": 0.0,
+     "steps": 1
+    },
+    "two levels, looking 2 ahead": {
+     "nonterminals": 7,
+     "productions of the start symbol": 5,
+     "result": "too narrow: 46 of the target's 88 strings to 10 terminals are not derived",
+     "seconds": 0.01,
+     "steps": 10
+    },
+    "two levels, looking 3 ahead": {
+     "nonterminals": 8,
+     "productions of the start symbol": 3,
+     "result": "another grammar for the same strings (checked to 10 terminals)",
+     "seconds": 0.01,
+     "steps": 15
+    },
+    "two levels, looking 5 ahead": {
+     "nonterminals": 8,
+     "productions of the start symbol": 3,
+     "result": "another grammar for the same strings (checked to 10 terminals)",
+     "seconds": 0.01,
+     "steps": 15
+    }
+   },
+   "sample counts": [
+    19,
+    9,
+    5,
+    5,
+    3,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "strings the rule gives": 12,
+   "the table's number of sample strings": 11,
+   "the table's search": "beam, width 4"
+  },
+  "a^2n": {
+   "runs": {
+    "beam, width 3, holding 6": {
+     "nonterminals": 2,
+     "productions of the start symbol": 2,
+     "result": "the target grammar",
+     "seconds": 0.01,
+     "steps": 6
+    },
+    "beam, width 4, holding 8": {
+     "nonterminals": 2,
+     "productions of the start symbol": 2,
+     "result": "the target grammar",
+     "seconds": 0.02,
+     "steps": 6
+    },
+    "best first, looking 1 ahead": {
+     "nonterminals": 3,
+     "productions of the start symbol": 5,
+     "result": "too narrow: 2 of the target's 7 strings to 14 terminals are not derived",
+     "seconds": 0.0,
+     "steps": 1
+    },
+    "best first, looking 2 ahead": {
+     "nonterminals": 3,
+     "productions of the start symbol": 5,
+     "result": "too narrow: 2 of the target's 7 strings to 14 terminals are not derived",
+     "seconds": 0.0,
+     "steps": 1
+    },
+    "best first, looking 3 ahead": {
+     "nonterminals": 4,
+     "productions of the start symbol": 3,
+     "result": "another grammar for the same strings (checked to 14 terminals)",
+     "seconds": 0.0,
+     "steps": 4
+    },
+    "best first, looking 5 ahead": {
+     "nonterminals": 4,
+     "productions of the start symbol": 3,
+     "result": "another grammar for the same strings (checked to 14 terminals)",
+     "seconds": 0.0,
+     "steps": 4
+    },
+    "two levels, looking 1 ahead": {
+     "nonterminals": 3,
+     "productions of the start symbol": 5,
+     "result": "too narrow: 2 of the target's 7 strings to 14 terminals are not derived",
+     "seconds": 0.0,
+     "steps": 1
+    },
+    "two levels, looking 2 ahead": {
+     "nonterminals": 2,
+     "productions of the start symbol": 2,
+     "result": "the target grammar",
+     "seconds": 0.0,
+     "steps": 6
+    },
+    "two levels, looking 3 ahead": {
+     "nonterminals": 2,
+     "productions of the start symbol": 2,
+     "result": "the target grammar",
+     "seconds": 0.0,
+     "steps": 6
+    },
+    "two levels, looking 5 ahead": {
+     "nonterminals": 2,
+     "productions of the start symbol": 2,
+     "result": "the target grammar",
+     "seconds": 0.0,
+     "steps": 6
+    }
+   },
+   "sample counts": [
+    33,
+    8,
+    4,
+    3,
+    2
+   ],
+   "strings the rule gives": 5,
+   "the table's number of sample strings": 5,
+   "the table's search": "best first"
+  },
+  "a^n b^n": {
+   "runs": {
+    "beam, width 3, holding 6": {
+     "nonterminals": 3,
+     "productions of the start symbol": 2,
+     "result": "the target grammar",
+     "seconds": 0.03,
+     "steps": 8
+    },
+    "beam, width 4, holding 8": {
+     "nonterminals": 3,
+     "productions of the start symbol": 2,
+     "result": "the target grammar",
+     "seconds": 0.04,
+     "steps": 8
+    },
+    "best first, looking 1 ahead": {
+     "nonterminals": 4,
+     "productions of the start symbol": 5,
+     "result": "too narrow: 2 of the target's 7 strings to 14 terminals are not derived",
+     "seconds": 0.0,
+     "steps": 1
+    },
+    "best first, looking 2 ahead": {
+     "nonterminals": 4,
+     "productions of the start symbol": 5,
+     "result": "too narrow: 2 of the target's 7 strings to 14 terminals are not derived",
+     "seconds": 0.0,
+     "steps": 1
+    },
+    "best first, looking 3 ahead": {
+     "nonterminals": 3,
+     "productions of the start symbol": 2,
+     "result": "the target grammar",
+     "seconds": 0.0,
+     "steps": 8
+    },
+    "best first, looking 5 ahead": {
+     "nonterminals": 3,
+     "productions of the start symbol": 2,
+     "result": "the target grammar",
+     "seconds": 0.0,
+     "steps": 8
+    },
+    "two levels, looking 1 ahead": {
+     "nonterminals": 4,
+     "productions of the start symbol": 5,
+     "result": "too narrow: 2 of the target's 7 strings to 14 terminals are not derived",
+     "seconds": 0.0,
+     "steps": 1
+    },
+    "two levels, looking 2 ahead": {
+     "nonterminals": 3,
+     "productions of the start symbol": 2,
+     "result": "the target grammar",
+     "seconds": 0.0,
+     "steps": 8
+    },
+    "two levels, looking 3 ahead": {
+     "nonterminals": 3,
+     "productions of the start symbol": 2,
+     "result": "the target grammar",
+     "seconds": 0.0,
+     "steps": 8
+    },
+    "two levels, looking 5 ahead": {
+     "nonterminals": 3,
+     "productions of the start symbol": 2,
+     "result": "the target grammar",
+     "seconds": 0.0,
+     "steps": 8
+    }
+   },
+   "sample counts": [
+    26,
+    13,
+    6,
+    3,
+    2
+   ],
+   "strings the rule gives": 5,
+   "the table's number of sample strings": 5,
+   "the table's search": "best first"
+  },
+  "w c w reversed": {
+   "runs": {
+    "beam, width 3, holding 6": {
+     "nonterminals": 4,
+     "productions of the start symbol": 3,
+     "result": "the target grammar",
+     "seconds": 0.02,
+     "steps": 6
+    },
+    "beam, width 4, holding 8": {
+     "nonterminals": 4,
+     "productions of the start symbol": 3,
+     "result": "the target grammar",
+     "seconds": 0.03,
+     "steps": 6
+    },
+    "best first, looking 1 ahead": {
+     "nonterminals": 4,
+     "productions of the start symbol": 7,
+     "result": "too narrow: 24 of the target's 31 strings to 9 terminals are not derived",
+     "seconds": 0.0,
+     "steps": 0
+    },
+    "best first, looking 2 ahead": {
+     "nonterminals": 4,
+     "productions of the start symbol": 7,
+     "result": "too narrow: 24 of the target's 31 strings to 9 terminals are not derived",
+     "seconds": 0.0,
+     "steps": 0
+    },
+    "best first, looking 3 ahead": {
+     "nonterminals": 4,
+     "productions of the start symbol": 7,
+     "result": "too narrow: 24 of the target's 31 strings to 9 terminals are not derived",
+     "seconds": 0.0,
+     "steps": 0
+    },
+    "best first, looking 5 ahead": {
+     "nonterminals": 4,
+     "productions of the start symbol": 3,
+     "result": "the target grammar",
+     "seconds": 0.0,
+     "steps": 6
+    },
+    "two levels, looking 1 ahead": {
+     "nonterminals": 4,
+     "productions of the start symbol": 7,
+     "result": "too narrow: 24 of the target's 31 strings to 9 terminals are not derived",
+     "seconds": 0.0,
+     "steps": 0
+    },
+    "two levels, looking 2 ahead": {
+     "nonterminals": 4,
+     "productions of the start symbol": 3,
+     "result": "the target grammar",
+     "seconds": 0.0,
+     "steps": 6
+    },
+    "two levels, looking 3 ahead": {
+     "nonterminals": 4,
+     "productions of the start symbol": 3,
+     "result": "the target grammar",
+     "seconds": 0.0,
+     "steps": 6
+    },
+    "two levels, looking 5 ahead": {
+     "nonterminals": 4,
+     "productions of the start symbol": 3,
+     "result": "the target grammar",
+     "seconds": 0.0,
+     "steps": 6
+    }
+   },
+   "sample counts": [
+    24,
+    8,
+    8,
+    3,
+    3,
+    2,
+    2
+   ],
+   "strings the rule gives": 7,
+   "the table's number of sample strings": 7,
+   "the table's search": "beam, width 3"
+  }
+ },
+ "the worked example": {
+  "beam, width 3, holding 6": {
+   "log10 likelihood": -8.77,
+   "result": "the target grammar",
+   "seconds": 0.02,
+   "steps": 6
+  },
+  "beam, width 4, holding 8": {
+   "log10 likelihood": -8.77,
+   "result": "the target grammar",
+   "seconds": 0.03,
+   "steps": 6
+  },
+  "best first, looking 1 ahead": {
+   "log10 likelihood": -8.69,
+   "result": "another grammar for the same strings (checked to 12 terminals)",
+   "seconds": 0.0,
+   "steps": 2
+  },
+  "best first, looking 2 ahead": {
+   "log10 likelihood": -8.77,
+   "result": "the target grammar",
+   "seconds": 0.0,
+   "steps": 6
+  },
+  "best first, looking 3 ahead": {
+   "log10 likelihood": -8.77,
+   "result": "the target grammar",
+   "seconds": 0.0,
+   "steps": 6
+  },
+  "best first, looking 5 ahead": {
+   "log10 likelihood": -8.77,
+   "result": "the target grammar",
+   "seconds": 0.0,
+   "steps": 6
+  },
+  "two levels, looking 1 ahead": {
+   "log10 likelihood": -8.77,
+   "result": "the target grammar",
+   "seconds": 0.0,
+   "steps": 6
+  },
+  "two levels, looking 2 ahead": {
+   "log10 likelihood": -8.77,
+   "result": "the target grammar",
+   "seconds": 0.0,
+   "steps": 6
+  },
+  "two levels, looking 3 ahead": {
+   "log10 likelihood": -8.77,
+   "result": "the target grammar",
+   "seconds": 0.0,
+   "steps": 6
+  },
+  "two levels, looking 5 ahead": {
+   "log10 likelihood": -8.77,
+   "result": "the target grammar",
+   "seconds": 0.0,
+   "steps": 6
+  }
+ }
+}
