@@ -1,0 +1,26 @@
+{
+ "all at once": {},
+ "as it arrives": {},
+ "second half starts at sentence": 1936,
+ "sentences": 3873,
+ "the grammar in a KATO node, in-process": {
+  "first step that differs": null,
+  "pairs KATO reports at the end equal the index kept without KATO": true,
+  "patterns learned in all": 968,
+  "patterns learned while taking the sentences in": 143,
+  "patterns retired": 647,
+  "predictions asked for": 976,
+  "productions at the end": 329,
+  "retired patterns brought back": 8,
+  "seconds with the grammar in KATO": 1.3,
+  "seconds without KATO": 0.4,
+  "sentences": 150,
+  "steps with the grammar in KATO": 144,
+  "steps without KATO": 144,
+  "the grammar read back from KATO is the grammar": true,
+  "the same productions and counts": true,
+  "the same steps in the same order": true,
+  "weight": 1.0
+ },
+ "values": 1388
+}

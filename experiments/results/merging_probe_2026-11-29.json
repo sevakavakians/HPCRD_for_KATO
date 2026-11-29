@@ -1,0 +1,2035 @@
+{
+ "all at once": {
+  "0.015625": {
+   "all sentences": {
+    "class places": {
+     "share": 0.061,
+     "values": 1388,
+     "values inside a longer variable": 0.063,
+     "values that are exactly one variable": 85,
+     "variables marked": 5140,
+     "variables that are exactly a value": 0.017
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.643,
+    "units of either kind": {
+     "share": 0.123,
+     "values": 1388,
+     "values inside a longer variable": 0.177,
+     "values that are exactly one variable": 171,
+     "variables marked": 16155,
+     "variables that are exactly a value": 0.011
+    }
+   },
+   "before": {
+    "description length, bits": 303818,
+    "log probability of the counts, bits": -71997,
+    "rules for sentences": 2887,
+    "units": 1189
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.089,
+     "exactly one unit": 0.12,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.189,
+     "exactly one unit": 0.344,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.03,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.007,
+     "exactly one unit": 0.007,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.01,
+     "exactly one unit": 0.081,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.074,
+     "exactly one unit": 0.136,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.071,
+     "values": 622,
+     "values inside a longer variable": 0.072,
+     "values that are exactly one variable": 44,
+     "variables marked": 2523,
+     "variables that are exactly a value": 0.017
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.636,
+    "units of either kind": {
+     "share": 0.138,
+     "values": 622,
+     "values inside a longer variable": 0.196,
+     "values that are exactly one variable": 86,
+     "variables marked": 7987,
+     "variables that are exactly a value": 0.011
+    }
+   },
+   "grammar": {
+    "chunk steps": 593,
+    "chunks": 457,
+    "classes": 104,
+    "description length, bits": 192542,
+    "largest class": 7,
+    "log probability of the counts, bits": -70851,
+    "merges": 139,
+    "merges of two units that nothing brought together": 0,
+    "rules for sentences": 2544,
+    "rules that more than one sentence uses": 278,
+    "steps": 732,
+    "the start symbol inside a rule": false,
+    "units": 1640,
+    "words": 1189,
+    "words in a class": 110
+   },
+   "second half": {
+    "class places": {
+     "share": 0.054,
+     "values": 766,
+     "values inside a longer variable": 0.055,
+     "values that are exactly one variable": 41,
+     "variables marked": 2617,
+     "variables that are exactly a value": 0.016
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.65,
+    "units of either kind": {
+     "share": 0.111,
+     "values": 766,
+     "values inside a longer variable": 0.162,
+     "values that are exactly one variable": 85,
+     "variables marked": 8168,
+     "variables that are exactly a value": 0.01
+    }
+   },
+   "seconds": 70.2,
+   "weight": 0.015625
+  },
+  "0.03125": {
+   "all sentences": {
+    "class places": {
+     "share": 0.062,
+     "values": 1388,
+     "values inside a longer variable": 0.08,
+     "values that are exactly one variable": 86,
+     "variables marked": 4957,
+     "variables that are exactly a value": 0.017
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.658,
+    "units of either kind": {
+     "share": 0.124,
+     "values": 1388,
+     "values inside a longer variable": 0.177,
+     "values that are exactly one variable": 172,
+     "variables marked": 15740,
+     "variables that are exactly a value": 0.011
+    }
+   },
+   "before": {
+    "description length, bits": 303818,
+    "log probability of the counts, bits": -71997,
+    "rules for sentences": 2887,
+    "units": 1189
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.089,
+     "exactly one unit": 0.12,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.189,
+     "exactly one unit": 0.344,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.03,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.007,
+     "exactly one unit": 0.007,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.01,
+     "exactly one unit": 0.081,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.086,
+     "exactly one unit": 0.148,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.071,
+     "values": 622,
+     "values inside a longer variable": 0.098,
+     "values that are exactly one variable": 44,
+     "variables marked": 2444,
+     "variables that are exactly a value": 0.018
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.658,
+    "units of either kind": {
+     "share": 0.138,
+     "values": 622,
+     "values inside a longer variable": 0.196,
+     "values that are exactly one variable": 86,
+     "variables marked": 7783,
+     "variables that are exactly a value": 0.011
+    }
+   },
+   "grammar": {
+    "chunk steps": 591,
+    "chunks": 440,
+    "classes": 110,
+    "description length, bits": 192327,
+    "largest class": 7,
+    "log probability of the counts, bits": -70925,
+    "merges": 145,
+    "merges of two units that nothing brought together": 0,
+    "rules for sentences": 2539,
+    "rules that more than one sentence uses": 286,
+    "steps": 736,
+    "the start symbol inside a rule": false,
+    "units": 1632,
+    "words": 1189,
+    "words in a class": 107
+   },
+   "second half": {
+    "class places": {
+     "share": 0.055,
+     "values": 766,
+     "values inside a longer variable": 0.065,
+     "values that are exactly one variable": 42,
+     "variables marked": 2513,
+     "variables that are exactly a value": 0.017
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.658,
+    "units of either kind": {
+     "share": 0.112,
+     "values": 766,
+     "values inside a longer variable": 0.162,
+     "values that are exactly one variable": 86,
+     "variables marked": 7957,
+     "variables that are exactly a value": 0.011
+    }
+   },
+   "seconds": 70.4,
+   "weight": 0.03125
+  },
+  "0.0625": {
+   "all sentences": {
+    "class places": {
+     "share": 0.076,
+     "values": 1388,
+     "values inside a longer variable": 0.083,
+     "values that are exactly one variable": 106,
+     "variables marked": 5075,
+     "variables that are exactly a value": 0.021
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.66,
+    "units of either kind": {
+     "share": 0.133,
+     "values": 1388,
+     "values inside a longer variable": 0.174,
+     "values that are exactly one variable": 185,
+     "variables marked": 16071,
+     "variables that are exactly a value": 0.012
+    }
+   },
+   "before": {
+    "description length, bits": 303818,
+    "log probability of the counts, bits": -71997,
+    "rules for sentences": 2887,
+    "units": 1189
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.106,
+     "exactly one unit": 0.138,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.225,
+     "exactly one unit": 0.361,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.03,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.007,
+     "exactly one unit": 0.007,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.017,
+     "exactly one unit": 0.081,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.123,
+     "exactly one unit": 0.185,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.09,
+     "values": 622,
+     "values inside a longer variable": 0.1,
+     "values that are exactly one variable": 56,
+     "variables marked": 2501,
+     "variables that are exactly a value": 0.022
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.661,
+    "units of either kind": {
+     "share": 0.15,
+     "values": 622,
+     "values inside a longer variable": 0.193,
+     "values that are exactly one variable": 93,
+     "variables marked": 7914,
+     "variables that are exactly a value": 0.012
+    }
+   },
+   "grammar": {
+    "chunk steps": 591,
+    "chunks": 427,
+    "classes": 115,
+    "description length, bits": 190528,
+    "largest class": 8,
+    "log probability of the counts, bits": -71022,
+    "merges": 164,
+    "merges of two units that nothing brought together": 0,
+    "rules for sentences": 2503,
+    "rules that more than one sentence uses": 277,
+    "steps": 755,
+    "the start symbol inside a rule": false,
+    "units": 1613,
+    "words": 1189,
+    "words in a class": 118
+   },
+   "second half": {
+    "class places": {
+     "share": 0.065,
+     "values": 766,
+     "values inside a longer variable": 0.069,
+     "values that are exactly one variable": 50,
+     "variables marked": 2574,
+     "variables that are exactly a value": 0.019
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.659,
+    "units of either kind": {
+     "share": 0.12,
+     "values": 766,
+     "values inside a longer variable": 0.159,
+     "values that are exactly one variable": 92,
+     "variables marked": 8157,
+     "variables that are exactly a value": 0.011
+    }
+   },
+   "seconds": 66.4,
+   "weight": 0.0625
+  },
+  "0.125": {
+   "all sentences": {
+    "class places": {
+     "share": 0.081,
+     "values": 1388,
+     "values inside a longer variable": 0.109,
+     "values that are exactly one variable": 112,
+     "variables marked": 5689,
+     "variables that are exactly a value": 0.02
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.715,
+    "units of either kind": {
+     "share": 0.13,
+     "values": 1388,
+     "values inside a longer variable": 0.179,
+     "values that are exactly one variable": 181,
+     "variables marked": 16242,
+     "variables that are exactly a value": 0.011
+    }
+   },
+   "before": {
+    "description length, bits": 303818,
+    "log probability of the counts, bits": -71997,
+    "rules for sentences": 2887,
+    "units": 1189
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.12,
+     "exactly one unit": 0.143,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.233,
+     "exactly one unit": 0.344,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.03,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.007,
+     "exactly one unit": 0.007,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.01,
+     "exactly one unit": 0.081,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.148,
+     "exactly one unit": 0.16,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.092,
+     "values": 622,
+     "values inside a longer variable": 0.125,
+     "values that are exactly one variable": 57,
+     "variables marked": 2828,
+     "variables that are exactly a value": 0.02
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.715,
+    "units of either kind": {
+     "share": 0.146,
+     "values": 622,
+     "values inside a longer variable": 0.203,
+     "values that are exactly one variable": 91,
+     "variables marked": 8071,
+     "variables that are exactly a value": 0.011
+    }
+   },
+   "grammar": {
+    "chunk steps": 599,
+    "chunks": 386,
+    "classes": 130,
+    "description length, bits": 187532,
+    "largest class": 9,
+    "log probability of the counts, bits": -71278,
+    "merges": 200,
+    "merges of two units that nothing brought together": 0,
+    "rules for sentences": 2437,
+    "rules that more than one sentence uses": 284,
+    "steps": 799,
+    "the start symbol inside a rule": false,
+    "units": 1580,
+    "words": 1189,
+    "words in a class": 125
+   },
+   "second half": {
+    "class places": {
+     "share": 0.072,
+     "values": 766,
+     "values inside a longer variable": 0.095,
+     "values that are exactly one variable": 55,
+     "variables marked": 2861,
+     "variables that are exactly a value": 0.019
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.714,
+    "units of either kind": {
+     "share": 0.117,
+     "values": 766,
+     "values inside a longer variable": 0.159,
+     "values that are exactly one variable": 90,
+     "variables marked": 8171,
+     "variables that are exactly a value": 0.011
+    }
+   },
+   "seconds": 64.3,
+   "weight": 0.125
+  },
+  "0.25": {
+   "all sentences": {
+    "class places": {
+     "share": 0.169,
+     "values": 1388,
+     "values inside a longer variable": 0.097,
+     "values that are exactly one variable": 234,
+     "variables marked": 11137,
+     "variables that are exactly a value": 0.021
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.961,
+    "units of either kind": {
+     "share": 0.212,
+     "values": 1388,
+     "values inside a longer variable": 0.161,
+     "values that are exactly one variable": 294,
+     "variables marked": 20435,
+     "variables that are exactly a value": 0.014
+    }
+   },
+   "before": {
+    "description length, bits": 303818,
+    "log probability of the counts, bits": -71997,
+    "rules for sentences": 2887,
+    "units": 1189
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.246,
+     "exactly one unit": 0.269,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.361,
+     "exactly one unit": 0.432,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.03,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.301,
+     "exactly one unit": 0.301,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.017,
+     "exactly one unit": 0.088,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.185,
+     "exactly one unit": 0.198,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.159,
+     "values": 622,
+     "values inside a longer variable": 0.106,
+     "values that are exactly one variable": 99,
+     "variables marked": 5447,
+     "variables that are exactly a value": 0.018
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.959,
+    "units of either kind": {
+     "share": 0.211,
+     "values": 622,
+     "values inside a longer variable": 0.175,
+     "values that are exactly one variable": 131,
+     "variables marked": 10105,
+     "variables that are exactly a value": 0.013
+    }
+   },
+   "grammar": {
+    "chunk steps": 591,
+    "chunks": 342,
+    "classes": 391,
+    "description length, bits": 176974,
+    "largest class": 10,
+    "log probability of the counts, bits": -73124,
+    "merges": 490,
+    "merges of two units that nothing brought together": 242,
+    "rules for sentences": 2327,
+    "rules that more than one sentence uses": 263,
+    "steps": 1081,
+    "the start symbol inside a rule": false,
+    "units": 1283,
+    "words": 1189,
+    "words in a class": 639
+   },
+   "second half": {
+    "class places": {
+     "share": 0.176,
+     "values": 766,
+     "values inside a longer variable": 0.09,
+     "values that are exactly one variable": 135,
+     "variables marked": 5690,
+     "variables that are exactly a value": 0.024
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.962,
+    "units of either kind": {
+     "share": 0.213,
+     "values": 766,
+     "values inside a longer variable": 0.149,
+     "values that are exactly one variable": 163,
+     "variables marked": 10330,
+     "variables that are exactly a value": 0.016
+    }
+   },
+   "seconds": 100.5,
+   "weight": 0.25
+  },
+  "0.5": {
+   "all sentences": {
+    "class places": {
+     "share": 0.265,
+     "values": 1388,
+     "values inside a longer variable": 0.12,
+     "values that are exactly one variable": 368,
+     "variables marked": 15182,
+     "variables that are exactly a value": 0.024
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.996,
+    "units of either kind": {
+     "share": 0.282,
+     "values": 1388,
+     "values inside a longer variable": 0.125,
+     "values that are exactly one variable": 392,
+     "variables marked": 22568,
+     "variables that are exactly a value": 0.017
+    }
+   },
+   "before": {
+    "description length, bits": 303818,
+    "log probability of the counts, bits": -71997,
+    "rules for sentences": 2887,
+    "units": 1189
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.413,
+     "exactly one unit": 0.413,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.63,
+     "exactly one unit": 0.696,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.012,
+     "exactly one unit": 0.012,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.322,
+     "exactly one unit": 0.322,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.029,
+     "exactly one unit": 0.05,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.247,
+     "exactly one unit": 0.247,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.299,
+     "values": 622,
+     "values inside a longer variable": 0.125,
+     "values that are exactly one variable": 186,
+     "variables marked": 7531,
+     "variables that are exactly a value": 0.025
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.995,
+    "units of either kind": {
+     "share": 0.315,
+     "values": 622,
+     "values inside a longer variable": 0.129,
+     "values that are exactly one variable": 196,
+     "variables marked": 11220,
+     "variables that are exactly a value": 0.017
+    }
+   },
+   "grammar": {
+    "chunk steps": 487,
+    "chunks": 179,
+    "classes": 348,
+    "description length, bits": 163480,
+    "largest class": 11,
+    "log probability of the counts, bits": -79008,
+    "merges": 921,
+    "merges of two units that nothing brought together": 646,
+    "rules for sentences": 2283,
+    "rules that more than one sentence uses": 262,
+    "steps": 1408,
+    "the start symbol inside a rule": false,
+    "units": 744,
+    "words": 1189,
+    "words in a class": 972
+   },
+   "second half": {
+    "class places": {
+     "share": 0.238,
+     "values": 766,
+     "values inside a longer variable": 0.116,
+     "values that are exactly one variable": 182,
+     "variables marked": 7651,
+     "variables that are exactly a value": 0.024
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.996,
+    "units of either kind": {
+     "share": 0.256,
+     "values": 766,
+     "values inside a longer variable": 0.123,
+     "values that are exactly one variable": 196,
+     "variables marked": 11348,
+     "variables that are exactly a value": 0.017
+    }
+   },
+   "seconds": 204.0,
+   "weight": 0.5
+  },
+  "1.0": {
+   "all sentences": {
+    "class places": {
+     "share": 0.347,
+     "values": 1388,
+     "values inside a longer variable": 0.116,
+     "values that are exactly one variable": 482,
+     "variables marked": 23377,
+     "variables that are exactly a value": 0.021
+    },
+    "sentences": 3873,
+    "sentences with a class place": 1.0,
+    "units of either kind": {
+     "share": 0.347,
+     "values": 1388,
+     "values inside a longer variable": 0.116,
+     "values that are exactly one variable": 482,
+     "variables marked": 26877,
+     "variables that are exactly a value": 0.018
+    }
+   },
+   "before": {
+    "description length, bits": 303818,
+    "log probability of the counts, bits": -71997,
+    "rules for sentences": 2887,
+    "units": 1189
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.57,
+     "exactly one unit": 0.57,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.907,
+     "exactly one unit": 0.907,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.024,
+     "exactly one unit": 0.024,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.322,
+     "exactly one unit": 0.322,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.014,
+     "exactly one unit": 0.014,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.247,
+     "exactly one unit": 0.247,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.402,
+     "values": 622,
+     "values inside a longer variable": 0.119,
+     "values that are exactly one variable": 250,
+     "variables marked": 11636,
+     "variables that are exactly a value": 0.021
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.999,
+    "units of either kind": {
+     "share": 0.402,
+     "values": 622,
+     "values inside a longer variable": 0.119,
+     "values that are exactly one variable": 250,
+     "variables marked": 13400,
+     "variables that are exactly a value": 0.019
+    }
+   },
+   "grammar": {
+    "chunk steps": 438,
+    "chunks": 31,
+    "classes": 208,
+    "description length, bits": 138947,
+    "largest class": 22,
+    "log probability of the counts, bits": -96392,
+    "merges": 1295,
+    "merges of two units that nothing brought together": 920,
+    "rules for sentences": 2152,
+    "rules that more than one sentence uses": 243,
+    "steps": 1733,
+    "the start symbol inside a rule": false,
+    "units": 318,
+    "words": 1189,
+    "words in a class": 1110
+   },
+   "second half": {
+    "class places": {
+     "share": 0.303,
+     "values": 766,
+     "values inside a longer variable": 0.114,
+     "values that are exactly one variable": 232,
+     "variables marked": 11741,
+     "variables that are exactly a value": 0.02
+    },
+    "sentences": 1937,
+    "sentences with a class place": 1.0,
+    "units of either kind": {
+     "share": 0.303,
+     "values": 766,
+     "values inside a longer variable": 0.114,
+     "values that are exactly one variable": 232,
+     "variables marked": 13477,
+     "variables that are exactly a value": 0.017
+    }
+   },
+   "seconds": 254.7,
+   "weight": 1.0
+  }
+ },
+ "all at once, merging only units that share a place": {
+  "0.015625": {
+   "all sentences": {
+    "class places": {
+     "share": 0.061,
+     "values": 1388,
+     "values inside a longer variable": 0.063,
+     "values that are exactly one variable": 85,
+     "variables marked": 5140,
+     "variables that are exactly a value": 0.017
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.643,
+    "units of either kind": {
+     "share": 0.123,
+     "values": 1388,
+     "values inside a longer variable": 0.177,
+     "values that are exactly one variable": 171,
+     "variables marked": 16155,
+     "variables that are exactly a value": 0.011
+    }
+   },
+   "before": {
+    "description length, bits": 303818,
+    "log probability of the counts, bits": -71997,
+    "rules for sentences": 2887,
+    "units": 1189
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.089,
+     "exactly one unit": 0.12,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.189,
+     "exactly one unit": 0.344,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.03,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.007,
+     "exactly one unit": 0.007,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.01,
+     "exactly one unit": 0.081,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.074,
+     "exactly one unit": 0.136,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.071,
+     "values": 622,
+     "values inside a longer variable": 0.072,
+     "values that are exactly one variable": 44,
+     "variables marked": 2523,
+     "variables that are exactly a value": 0.017
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.636,
+    "units of either kind": {
+     "share": 0.138,
+     "values": 622,
+     "values inside a longer variable": 0.196,
+     "values that are exactly one variable": 86,
+     "variables marked": 7987,
+     "variables that are exactly a value": 0.011
+    }
+   },
+   "grammar": {
+    "chunk steps": 593,
+    "chunks": 457,
+    "classes": 104,
+    "description length, bits": 192542,
+    "largest class": 7,
+    "log probability of the counts, bits": -70851,
+    "merges": 139,
+    "merges of two units that nothing brought together": 0,
+    "rules for sentences": 2544,
+    "rules that more than one sentence uses": 278,
+    "steps": 732,
+    "the start symbol inside a rule": false,
+    "units": 1640,
+    "words": 1189,
+    "words in a class": 110
+   },
+   "second half": {
+    "class places": {
+     "share": 0.054,
+     "values": 766,
+     "values inside a longer variable": 0.055,
+     "values that are exactly one variable": 41,
+     "variables marked": 2617,
+     "variables that are exactly a value": 0.016
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.65,
+    "units of either kind": {
+     "share": 0.111,
+     "values": 766,
+     "values inside a longer variable": 0.162,
+     "values that are exactly one variable": 85,
+     "variables marked": 8168,
+     "variables that are exactly a value": 0.01
+    }
+   },
+   "seconds": 53.5,
+   "weight": 0.015625
+  },
+  "0.03125": {
+   "all sentences": {
+    "class places": {
+     "share": 0.062,
+     "values": 1388,
+     "values inside a longer variable": 0.08,
+     "values that are exactly one variable": 86,
+     "variables marked": 4957,
+     "variables that are exactly a value": 0.017
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.658,
+    "units of either kind": {
+     "share": 0.124,
+     "values": 1388,
+     "values inside a longer variable": 0.177,
+     "values that are exactly one variable": 172,
+     "variables marked": 15740,
+     "variables that are exactly a value": 0.011
+    }
+   },
+   "before": {
+    "description length, bits": 303818,
+    "log probability of the counts, bits": -71997,
+    "rules for sentences": 2887,
+    "units": 1189
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.089,
+     "exactly one unit": 0.12,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.189,
+     "exactly one unit": 0.344,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.03,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.007,
+     "exactly one unit": 0.007,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.01,
+     "exactly one unit": 0.081,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.086,
+     "exactly one unit": 0.148,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.071,
+     "values": 622,
+     "values inside a longer variable": 0.098,
+     "values that are exactly one variable": 44,
+     "variables marked": 2444,
+     "variables that are exactly a value": 0.018
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.658,
+    "units of either kind": {
+     "share": 0.138,
+     "values": 622,
+     "values inside a longer variable": 0.196,
+     "values that are exactly one variable": 86,
+     "variables marked": 7783,
+     "variables that are exactly a value": 0.011
+    }
+   },
+   "grammar": {
+    "chunk steps": 591,
+    "chunks": 440,
+    "classes": 110,
+    "description length, bits": 192327,
+    "largest class": 7,
+    "log probability of the counts, bits": -70925,
+    "merges": 145,
+    "merges of two units that nothing brought together": 0,
+    "rules for sentences": 2539,
+    "rules that more than one sentence uses": 286,
+    "steps": 736,
+    "the start symbol inside a rule": false,
+    "units": 1632,
+    "words": 1189,
+    "words in a class": 107
+   },
+   "second half": {
+    "class places": {
+     "share": 0.055,
+     "values": 766,
+     "values inside a longer variable": 0.065,
+     "values that are exactly one variable": 42,
+     "variables marked": 2513,
+     "variables that are exactly a value": 0.017
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.658,
+    "units of either kind": {
+     "share": 0.112,
+     "values": 766,
+     "values inside a longer variable": 0.162,
+     "values that are exactly one variable": 86,
+     "variables marked": 7957,
+     "variables that are exactly a value": 0.011
+    }
+   },
+   "seconds": 75.2,
+   "weight": 0.03125
+  },
+  "0.0625": {
+   "all sentences": {
+    "class places": {
+     "share": 0.076,
+     "values": 1388,
+     "values inside a longer variable": 0.083,
+     "values that are exactly one variable": 106,
+     "variables marked": 5075,
+     "variables that are exactly a value": 0.021
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.66,
+    "units of either kind": {
+     "share": 0.133,
+     "values": 1388,
+     "values inside a longer variable": 0.174,
+     "values that are exactly one variable": 185,
+     "variables marked": 16071,
+     "variables that are exactly a value": 0.012
+    }
+   },
+   "before": {
+    "description length, bits": 303818,
+    "log probability of the counts, bits": -71997,
+    "rules for sentences": 2887,
+    "units": 1189
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.106,
+     "exactly one unit": 0.138,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.225,
+     "exactly one unit": 0.361,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.03,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.007,
+     "exactly one unit": 0.007,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.017,
+     "exactly one unit": 0.081,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.123,
+     "exactly one unit": 0.185,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.09,
+     "values": 622,
+     "values inside a longer variable": 0.1,
+     "values that are exactly one variable": 56,
+     "variables marked": 2501,
+     "variables that are exactly a value": 0.022
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.661,
+    "units of either kind": {
+     "share": 0.15,
+     "values": 622,
+     "values inside a longer variable": 0.193,
+     "values that are exactly one variable": 93,
+     "variables marked": 7914,
+     "variables that are exactly a value": 0.012
+    }
+   },
+   "grammar": {
+    "chunk steps": 591,
+    "chunks": 427,
+    "classes": 115,
+    "description length, bits": 190528,
+    "largest class": 8,
+    "log probability of the counts, bits": -71022,
+    "merges": 164,
+    "merges of two units that nothing brought together": 0,
+    "rules for sentences": 2503,
+    "rules that more than one sentence uses": 277,
+    "steps": 755,
+    "the start symbol inside a rule": false,
+    "units": 1613,
+    "words": 1189,
+    "words in a class": 118
+   },
+   "second half": {
+    "class places": {
+     "share": 0.065,
+     "values": 766,
+     "values inside a longer variable": 0.069,
+     "values that are exactly one variable": 50,
+     "variables marked": 2574,
+     "variables that are exactly a value": 0.019
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.659,
+    "units of either kind": {
+     "share": 0.12,
+     "values": 766,
+     "values inside a longer variable": 0.159,
+     "values that are exactly one variable": 92,
+     "variables marked": 8157,
+     "variables that are exactly a value": 0.011
+    }
+   },
+   "seconds": 84.2,
+   "weight": 0.0625
+  },
+  "0.125": {
+   "all sentences": {
+    "class places": {
+     "share": 0.081,
+     "values": 1388,
+     "values inside a longer variable": 0.109,
+     "values that are exactly one variable": 112,
+     "variables marked": 5689,
+     "variables that are exactly a value": 0.02
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.715,
+    "units of either kind": {
+     "share": 0.13,
+     "values": 1388,
+     "values inside a longer variable": 0.179,
+     "values that are exactly one variable": 181,
+     "variables marked": 16242,
+     "variables that are exactly a value": 0.011
+    }
+   },
+   "before": {
+    "description length, bits": 303818,
+    "log probability of the counts, bits": -71997,
+    "rules for sentences": 2887,
+    "units": 1189
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.12,
+     "exactly one unit": 0.143,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.233,
+     "exactly one unit": 0.344,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.03,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.007,
+     "exactly one unit": 0.007,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.01,
+     "exactly one unit": 0.081,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.148,
+     "exactly one unit": 0.16,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.092,
+     "values": 622,
+     "values inside a longer variable": 0.125,
+     "values that are exactly one variable": 57,
+     "variables marked": 2828,
+     "variables that are exactly a value": 0.02
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.715,
+    "units of either kind": {
+     "share": 0.146,
+     "values": 622,
+     "values inside a longer variable": 0.203,
+     "values that are exactly one variable": 91,
+     "variables marked": 8071,
+     "variables that are exactly a value": 0.011
+    }
+   },
+   "grammar": {
+    "chunk steps": 599,
+    "chunks": 386,
+    "classes": 130,
+    "description length, bits": 187532,
+    "largest class": 9,
+    "log probability of the counts, bits": -71278,
+    "merges": 200,
+    "merges of two units that nothing brought together": 0,
+    "rules for sentences": 2437,
+    "rules that more than one sentence uses": 284,
+    "steps": 799,
+    "the start symbol inside a rule": false,
+    "units": 1580,
+    "words": 1189,
+    "words in a class": 125
+   },
+   "second half": {
+    "class places": {
+     "share": 0.072,
+     "values": 766,
+     "values inside a longer variable": 0.095,
+     "values that are exactly one variable": 55,
+     "variables marked": 2861,
+     "variables that are exactly a value": 0.019
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.714,
+    "units of either kind": {
+     "share": 0.117,
+     "values": 766,
+     "values inside a longer variable": 0.159,
+     "values that are exactly one variable": 90,
+     "variables marked": 8171,
+     "variables that are exactly a value": 0.011
+    }
+   },
+   "seconds": 58.8,
+   "weight": 0.125
+  },
+  "0.25": {
+   "all sentences": {
+    "class places": {
+     "share": 0.119,
+     "values": 1388,
+     "values inside a longer variable": 0.097,
+     "values that are exactly one variable": 165,
+     "variables marked": 10647,
+     "variables that are exactly a value": 0.015
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.953,
+    "units of either kind": {
+     "share": 0.162,
+     "values": 1388,
+     "values inside a longer variable": 0.161,
+     "values that are exactly one variable": 225,
+     "variables marked": 19951,
+     "variables that are exactly a value": 0.011
+    }
+   },
+   "before": {
+    "description length, bits": 303818,
+    "log probability of the counts, bits": -71997,
+    "rules for sentences": 2887,
+    "units": 1189
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.223,
+     "exactly one unit": 0.246,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.295,
+     "exactly one unit": 0.366,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.03,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.007,
+     "exactly one unit": 0.007,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.017,
+     "exactly one unit": 0.088,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.148,
+     "exactly one unit": 0.16,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.137,
+     "values": 622,
+     "values inside a longer variable": 0.106,
+     "values that are exactly one variable": 85,
+     "variables marked": 5290,
+     "variables that are exactly a value": 0.016
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.954,
+    "units of either kind": {
+     "share": 0.188,
+     "values": 622,
+     "values inside a longer variable": 0.175,
+     "values that are exactly one variable": 117,
+     "variables marked": 9952,
+     "variables that are exactly a value": 0.012
+    }
+   },
+   "grammar": {
+    "chunk steps": 591,
+    "chunks": 343,
+    "classes": 149,
+    "description length, bits": 181004,
+    "largest class": 10,
+    "log probability of the counts, bits": -72383,
+    "merges": 247,
+    "merges of two units that nothing brought together": 0,
+    "rules for sentences": 2328,
+    "rules that more than one sentence uses": 263,
+    "steps": 838,
+    "the start symbol inside a rule": false,
+    "units": 1526,
+    "words": 1189,
+    "words in a class": 155
+   },
+   "second half": {
+    "class places": {
+     "share": 0.104,
+     "values": 766,
+     "values inside a longer variable": 0.09,
+     "values that are exactly one variable": 80,
+     "variables marked": 5357,
+     "variables that are exactly a value": 0.015
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.952,
+    "units of either kind": {
+     "share": 0.141,
+     "values": 766,
+     "values inside a longer variable": 0.149,
+     "values that are exactly one variable": 108,
+     "variables marked": 9999,
+     "variables that are exactly a value": 0.011
+    }
+   },
+   "seconds": 58.3,
+   "weight": 0.25
+  },
+  "0.5": {
+   "all sentences": {
+    "class places": {
+     "share": 0.141,
+     "values": 1388,
+     "values inside a longer variable": 0.111,
+     "values that are exactly one variable": 196,
+     "variables marked": 14003,
+     "variables that are exactly a value": 0.014
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.988,
+    "units of either kind": {
+     "share": 0.184,
+     "values": 1388,
+     "values inside a longer variable": 0.146,
+     "values that are exactly one variable": 256,
+     "variables marked": 21885,
+     "variables that are exactly a value": 0.012
+    }
+   },
+   "before": {
+    "description length, bits": 303818,
+    "log probability of the counts, bits": -71997,
+    "rules for sentences": 2887,
+    "units": 1189
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.261,
+     "exactly one unit": 0.292,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.348,
+     "exactly one unit": 0.414,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.012,
+     "exactly one unit": 0.042,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.007,
+     "exactly one unit": 0.007,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.031,
+     "exactly one unit": 0.088,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.123,
+     "exactly one unit": 0.185,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.178,
+     "values": 622,
+     "values inside a longer variable": 0.116,
+     "values that are exactly one variable": 111,
+     "variables marked": 7151,
+     "variables that are exactly a value": 0.016
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.992,
+    "units of either kind": {
+     "share": 0.22,
+     "values": 622,
+     "values inside a longer variable": 0.154,
+     "values that are exactly one variable": 137,
+     "variables marked": 11051,
+     "variables that are exactly a value": 0.012
+    }
+   },
+   "grammar": {
+    "chunk steps": 596,
+    "chunks": 300,
+    "classes": 155,
+    "description length, bits": 175249,
+    "largest class": 11,
+    "log probability of the counts, bits": -74707,
+    "merges": 309,
+    "merges of two units that nothing brought together": 0,
+    "rules for sentences": 2237,
+    "rules that more than one sentence uses": 262,
+    "steps": 905,
+    "the start symbol inside a rule": false,
+    "units": 1465,
+    "words": 1189,
+    "words in a class": 179
+   },
+   "second half": {
+    "class places": {
+     "share": 0.111,
+     "values": 766,
+     "values inside a longer variable": 0.107,
+     "values that are exactly one variable": 85,
+     "variables marked": 6852,
+     "variables that are exactly a value": 0.012
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.985,
+    "units of either kind": {
+     "share": 0.155,
+     "values": 766,
+     "values inside a longer variable": 0.138,
+     "values that are exactly one variable": 119,
+     "variables marked": 10834,
+     "variables that are exactly a value": 0.011
+    }
+   },
+   "seconds": 62.4,
+   "weight": 0.5
+  },
+  "1.0": {
+   "all sentences": {
+    "class places": {
+     "share": 0.186,
+     "values": 1388,
+     "values inside a longer variable": 0.112,
+     "values that are exactly one variable": 258,
+     "variables marked": 19135,
+     "variables that are exactly a value": 0.013
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.996,
+    "units of either kind": {
+     "share": 0.218,
+     "values": 1388,
+     "values inside a longer variable": 0.145,
+     "values that are exactly one variable": 302,
+     "variables marked": 25257,
+     "variables that are exactly a value": 0.012
+    }
+   },
+   "before": {
+    "description length, bits": 303818,
+    "log probability of the counts, bits": -71997,
+    "rules for sentences": 2887,
+    "units": 1189
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.41,
+     "exactly one unit": 0.41,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.339,
+     "exactly one unit": 0.423,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.012,
+     "exactly one unit": 0.042,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.014,
+     "exactly one unit": 0.014,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.052,
+     "exactly one unit": 0.093,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.148,
+     "exactly one unit": 0.185,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.22,
+     "values": 622,
+     "values inside a longer variable": 0.116,
+     "values that are exactly one variable": 137,
+     "variables marked": 9747,
+     "variables that are exactly a value": 0.014
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.997,
+    "units of either kind": {
+     "share": 0.252,
+     "values": 622,
+     "values inside a longer variable": 0.15,
+     "values that are exactly one variable": 157,
+     "variables marked": 12775,
+     "variables that are exactly a value": 0.012
+    }
+   },
+   "grammar": {
+    "chunk steps": 633,
+    "chunks": 251,
+    "classes": 162,
+    "description length, bits": 164370,
+    "largest class": 14,
+    "log probability of the counts, bits": -79446,
+    "merges": 428,
+    "merges of two units that nothing brought together": 0,
+    "rules for sentences": 2067,
+    "rules that more than one sentence uses": 244,
+    "steps": 1061,
+    "the start symbol inside a rule": false,
+    "units": 1374,
+    "words": 1189,
+    "words in a class": 228
+   },
+   "second half": {
+    "class places": {
+     "share": 0.158,
+     "values": 766,
+     "values inside a longer variable": 0.108,
+     "values that are exactly one variable": 121,
+     "variables marked": 9388,
+     "variables that are exactly a value": 0.013
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.995,
+    "units of either kind": {
+     "share": 0.189,
+     "values": 766,
+     "values inside a longer variable": 0.141,
+     "values that are exactly one variable": 145,
+     "variables marked": 12482,
+     "variables that are exactly a value": 0.012
+    }
+   },
+   "seconds": 86.0,
+   "weight": 1.0
+  }
+ },
+ "as it arrives": {
+  "0.125": {
+   "as the sentence arrived": {
+    "all sentences": {
+     "class places": {
+      "share": 0.06,
+      "values": 1388,
+      "values inside a longer variable": 0.016,
+      "values that are exactly one variable": 83,
+      "variables marked": 4645,
+      "variables that are exactly a value": 0.018
+     },
+     "sentences": 3873,
+     "sentences with a class place": 0.604,
+     "units of either kind": {
+      "share": 0.078,
+      "values": 1388,
+      "values inside a longer variable": 0.084,
+      "values that are exactly one variable": 108,
+      "variables marked": 14040,
+      "variables that are exactly a value": 0.008
+     }
+    },
+    "first half": {
+     "class places": {
+      "share": 0.047,
+      "values": 622,
+      "values inside a longer variable": 0.011,
+      "values that are exactly one variable": 29,
+      "variables marked": 1955,
+      "variables that are exactly a value": 0.015
+     },
+     "sentences": 1936,
+     "sentences with a class place": 0.53,
+     "units of either kind": {
+      "share": 0.053,
+      "values": 622,
+      "values inside a longer variable": 0.077,
+      "values that are exactly one variable": 33,
+      "variables marked": 6098,
+      "variables that are exactly a value": 0.005
+     }
+    },
+    "second half": {
+     "class places": {
+      "share": 0.07,
+      "values": 766,
+      "values inside a longer variable": 0.02,
+      "values that are exactly one variable": 54,
+      "variables marked": 2690,
+      "variables that are exactly a value": 0.02
+     },
+     "sentences": 1937,
+     "sentences with a class place": 0.677,
+     "units of either kind": {
+      "share": 0.098,
+      "values": 766,
+      "values inside a longer variable": 0.089,
+      "values that are exactly one variable": 75,
+      "variables marked": 7942,
+      "variables that are exactly a value": 0.009
+     }
+    }
+   },
+   "at the end": {
+    "all sentences": {
+     "class places": {
+      "share": 0.098,
+      "values": 1388,
+      "values inside a longer variable": 0.071,
+      "values that are exactly one variable": 136,
+      "variables marked": 7499,
+      "variables that are exactly a value": 0.018
+     },
+     "sentences": 3873,
+     "sentences with a class place": 0.818,
+     "units of either kind": {
+      "share": 0.15,
+      "values": 1388,
+      "values inside a longer variable": 0.155,
+      "values that are exactly one variable": 208,
+      "variables marked": 18188,
+      "variables that are exactly a value": 0.011
+     }
+    },
+    "by kind": {
+     "city": {
+      "exactly one class place": 0.246,
+      "exactly one unit": 0.269,
+      "values": 349
+     },
+     "cuisine": {
+      "exactly one class place": 0.159,
+      "exactly one unit": 0.295,
+      "values": 227
+     },
+     "date": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.03,
+      "values": 165
+     },
+     "restaurant_name": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.0,
+      "values": 146
+     },
+     "time": {
+      "exactly one class place": 0.012,
+      "exactly one unit": 0.071,
+      "values": 420
+     },
+     "title": {
+      "exactly one class place": 0.111,
+      "exactly one unit": 0.148,
+      "values": 81
+     }
+    },
+    "first half": {
+     "class places": {
+      "share": 0.111,
+      "values": 622,
+      "values inside a longer variable": 0.093,
+      "values that are exactly one variable": 69,
+      "variables marked": 4045,
+      "variables that are exactly a value": 0.017
+     },
+     "sentences": 1936,
+     "sentences with a class place": 0.845,
+     "units of either kind": {
+      "share": 0.167,
+      "values": 622,
+      "values inside a longer variable": 0.183,
+      "values that are exactly one variable": 104,
+      "variables marked": 9249,
+      "variables that are exactly a value": 0.011
+     }
+    },
+    "second half": {
+     "class places": {
+      "share": 0.087,
+      "values": 766,
+      "values inside a longer variable": 0.052,
+      "values that are exactly one variable": 67,
+      "variables marked": 3454,
+      "variables that are exactly a value": 0.019
+     },
+     "sentences": 1937,
+     "sentences with a class place": 0.792,
+     "units of either kind": {
+      "share": 0.136,
+      "values": 766,
+      "values inside a longer variable": 0.132,
+      "values that are exactly one variable": 104,
+      "variables marked": 8939,
+      "variables that are exactly a value": 0.012
+     }
+    }
+   },
+   "grammar": {
+    "chunk steps": 8062,
+    "chunks": 453,
+    "classes": 136,
+    "description length, bits": 199180,
+    "largest class": 7,
+    "log probability of the counts, bits": -73437,
+    "merges": 367,
+    "merges of two units that nothing brought together": 0,
+    "rules for sentences": 2535,
+    "rules that more than one sentence uses": 282,
+    "steps": 8429,
+    "the start symbol inside a rule": false,
+    "units": 1655,
+    "words": 1189,
+    "words in a class": 123
+   },
+   "seconds": 412.0,
+   "sentences the grammar derived before they were taken in": 0.278,
+   "weight": 0.125
+  },
+  "1.0": {
+   "as the sentence arrived": {
+    "all sentences": {
+     "class places": {
+      "share": 0.31,
+      "values": 1388,
+      "values inside a longer variable": 0.0,
+      "values that are exactly one variable": 430,
+      "variables marked": 27415,
+      "variables that are exactly a value": 0.016
+     },
+     "sentences": 3873,
+     "sentences with a class place": 0.992,
+     "units of either kind": {
+      "share": 0.31,
+      "values": 1388,
+      "values inside a longer variable": 0.0,
+      "values that are exactly one variable": 430,
+      "variables marked": 27428,
+      "variables that are exactly a value": 0.016
+     }
+    },
+    "first half": {
+     "class places": {
+      "share": 0.36,
+      "values": 622,
+      "values inside a longer variable": 0.0,
+      "values that are exactly one variable": 224,
+      "variables marked": 12628,
+      "variables that are exactly a value": 0.018
+     },
+     "sentences": 1936,
+     "sentences with a class place": 0.984,
+     "units of either kind": {
+      "share": 0.36,
+      "values": 622,
+      "values inside a longer variable": 0.0,
+      "values that are exactly one variable": 224,
+      "variables marked": 12641,
+      "variables that are exactly a value": 0.018
+     }
+    },
+    "second half": {
+     "class places": {
+      "share": 0.269,
+      "values": 766,
+      "values inside a longer variable": 0.0,
+      "values that are exactly one variable": 206,
+      "variables marked": 14787,
+      "variables that are exactly a value": 0.014
+     },
+     "sentences": 1937,
+     "sentences with a class place": 1.0,
+     "units of either kind": {
+      "share": 0.269,
+      "values": 766,
+      "values inside a longer variable": 0.0,
+      "values that are exactly one variable": 206,
+      "variables marked": 14787,
+      "variables that are exactly a value": 0.014
+     }
+    }
+   },
+   "at the end": {
+    "all sentences": {
+     "class places": {
+      "share": 0.312,
+      "values": 1388,
+      "values inside a longer variable": 0.0,
+      "values that are exactly one variable": 433,
+      "variables marked": 31861,
+      "variables that are exactly a value": 0.014
+     },
+     "sentences": 3873,
+     "sentences with a class place": 1.0,
+     "units of either kind": {
+      "share": 0.312,
+      "values": 1388,
+      "values inside a longer variable": 0.0,
+      "values that are exactly one variable": 433,
+      "variables marked": 31861,
+      "variables that are exactly a value": 0.014
+     }
+    },
+    "by kind": {
+     "city": {
+      "exactly one class place": 0.544,
+      "exactly one unit": 0.544,
+      "values": 349
+     },
+     "cuisine": {
+      "exactly one class place": 0.78,
+      "exactly one unit": 0.78,
+      "values": 227
+     },
+     "date": {
+      "exactly one class place": 0.024,
+      "exactly one unit": 0.024,
+      "values": 165
+     },
+     "restaurant_name": {
+      "exactly one class place": 0.329,
+      "exactly one unit": 0.329,
+      "values": 146
+     },
+     "time": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.0,
+      "values": 420
+     },
+     "title": {
+      "exactly one class place": 0.173,
+      "exactly one unit": 0.173,
+      "values": 81
+     }
+    },
+    "first half": {
+     "class places": {
+      "share": 0.365,
+      "values": 622,
+      "values inside a longer variable": 0.0,
+      "values that are exactly one variable": 227,
+      "variables marked": 15983,
+      "variables that are exactly a value": 0.014
+     },
+     "sentences": 1936,
+     "sentences with a class place": 1.0,
+     "units of either kind": {
+      "share": 0.365,
+      "values": 622,
+      "values inside a longer variable": 0.0,
+      "values that are exactly one variable": 227,
+      "variables marked": 15983,
+      "variables that are exactly a value": 0.014
+     }
+    },
+    "second half": {
+     "class places": {
+      "share": 0.269,
+      "values": 766,
+      "values inside a longer variable": 0.0,
+      "values that are exactly one variable": 206,
+      "variables marked": 15878,
+      "variables that are exactly a value": 0.013
+     },
+     "sentences": 1937,
+     "sentences with a class place": 1.0,
+     "units of either kind": {
+      "share": 0.269,
+      "values": 766,
+      "values inside a longer variable": 0.0,
+      "values that are exactly one variable": 206,
+      "variables marked": 15878,
+      "variables that are exactly a value": 0.013
+     }
+    }
+   },
+   "grammar": {
+    "chunk steps": 62,
+    "chunks": 0,
+    "classes": 28,
+    "description length, bits": 141291,
+    "largest class": 80,
+    "log probability of the counts, bits": -156342,
+    "merges": 1214,
+    "merges of two units that nothing brought together": 1124,
+    "rules for sentences": 2652,
+    "rules that more than one sentence uses": 290,
+    "steps": 1276,
+    "the start symbol inside a rule": false,
+    "units": 28,
+    "words": 1189,
+    "words in a class": 1189
+   },
+   "seconds": 520.4,
+   "sentences the grammar derived before they were taken in": 0.292,
+   "weight": 1.0
+  }
+ },
+ "note": "'chunk steps' counts every chunk step; giving a known run its chunk again in another production is one. 'as it arrives' was run on its own (the same script with --weights and --arriving 1.0 0.125) and put in this file.",
+ "second half starts at sentence": 1936,
+ "sentences": 3873,
+ "values": 1388,
+ "weight picked on the first half": "1.0"
+}

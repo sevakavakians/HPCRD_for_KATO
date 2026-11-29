@@ -15,7 +15,8 @@ by reading KATO's prediction ensembles. The data is any sequence of symbols. Tex
 Status: a reference sketch with worked examples, tests, one small probe on annotated text and one
 published benchmark (`experiments/`). On the probe about one annotated slot in five is found
 exactly, at best. On the benchmark, a published log parser's loop run on KATO's matcher gives that
-parser's accuracy.
+parser's accuracy. Two published grammar learners, run on the probe on 29 Nov, do no better there, and
+a rule that only counts how often a word occurs finds as much as one rule per sentence does.
 
 ## The idea in one picture
 
@@ -51,11 +52,18 @@ Four rounds so far:
   benchmark. And what entropy can and cannot do about one rule for a whole sentence: KATO's weight of evidence
   as a floor on joining a rule, two published rules for cutting by branching entropy
   (`experiments/branching.py`), and rules for parts of sentences (`experiments/entropy_probe.py`).
+- 29 Nov, a second follow-up. Two published grammar learners on the probe. ADIOS (Solan and others 2005), run
+  through an open re-implementation (`experiments/adios_reference.py`). Bayesian model merging (Stolcke and
+  Omohundro 1994), built as published (`hpcrd/merging.py`), held to the worked example of its source and to
+  the paper's formal languages (`experiments/formal_languages.py`), put on a KATO node
+  (`hpcrd/merging_on_kato.py`) and run on the probe (`experiments/merging_probe.py`). And the yardsticks the
+  probe had been missing (`experiments/yardsticks.py`).
 
 The write-ups are in `docs/`: `summary-2026-11-26.md` (all four rounds, for a new reader), `worked-examples-2026-11-24.md` (round 1),
 `round-2-sequences-and-gap-variables-2026-11-24.md` (round 2),
 `round-3-published-methods-2026-11-24.md` (round 3) and
-`round-4-log-benchmark-and-outer-loop-2026-11-24.md` (round 4), `entropy-and-rule-units-2026-11-26.md` (the follow-up)
+`round-4-log-benchmark-and-outer-loop-2026-11-24.md` (round 4), `entropy-and-rule-units-2026-11-26.md` (the follow-up),
+`model-merging-and-adios-2026-11-29.md` (the second follow-up)
 and `methods-register.md` (the methods looked at, and what is to be built). `examples/report.txt` and
 `examples/report_sequences.txt` are the full outputs the first two quote, and `experiments/results/` has the numbers.
 
@@ -69,6 +77,9 @@ and `methods-register.md` (the methods looked at, and what is to be built). `exa
 | `hpcrd/modeler.py` | The module between node_0 and nodes 1a, 1b, 2a, 2b. Every open choice is a field of `Settings`. |
 | `hpcrd/templates.py` | Spell's loop on a KATO node (`TemplateReader`): one template per message type, edited by learning the new pattern and retiring the old one. A line belongs to its type, whatever its template becomes. `PositionReader` is the same loop with Drain's rule for joining: a symbol carries its position, so that KATO's matches are Drain's count. `evidence` is an optional floor on KATO's weight of evidence for a join; it is off unless asked for. |
 | `hpcrd/show.py` | Printing helpers. |
+| `hpcrd/merging.py` | Bayesian model merging for grammars, as published (Stolcke and Omohundro 1994; Stolcke 1994, chapter 4): merge, chunk, the judge (description length and the probability of the counts), best-first search with look-ahead, the two-level search, beam search. No KATO. |
+| `hpcrd/chart.py` | Parsing with such a grammar: the best derivation of a sentence, all derivations of a short one, the strings a grammar derives, and the likelihood the thesis prints for its worked example. No KATO. |
+| `hpcrd/merging_on_kato.py` | The same search with the grammar in a KATO node: every rule a pattern, the pairs to merge read from KATO's predictions, a step taken as learn and retire. Its head says what KATO does and what it has no call for. |
 | `examples/worked_examples.py` | Round 1's worked examples (1 to 6). Prints `examples/report.txt`. |
 | `examples/sequences.py` | Round 2's examples (7 to 12). Prints `examples/report_sequences.txt`. |
 | `experiments/baselines.py` | Drain (through `drain3`), Spell (from the paper's description) and Spell's loop on KATO, on the same probe. `--sweep`: Spell alone over its threshold. |
@@ -76,6 +87,10 @@ and `methods-register.md` (the methods looked at, and what is to be built). `exa
 | `experiments/sgd_probe.py` | VAR spans against annotated slot spans on pinned Schema-Guided Dialogue files. The data is fetched at run time and kept outside the repository; `experiments/results/` holds numbers only. |
 | `experiments/branching.py` | Branching entropy over token sequences, and two published rules for cutting by it (Jin and Tanaka-Ishii 2006). Counts only; no KATO. |
 | `experiments/entropy_probe.py` | On the same dialogue sentences: KATO's weight of evidence as a floor on joining a rule, entropy at the edges of the marked values, the two cutting rules, rules for parts of sentences, what stood at Spell's placeholders, and the entropy of KATO's own next-event distribution. |
+| `experiments/formal_languages.py` | Model merging on the thesis's worked example and on the formal languages of the paper's table, with samples rebuilt by one stated rule (the paper's own are in a 1976 article). Under two seconds. |
+| `experiments/adios_reference.py` | ADIOS on the dialogue sentences, through `madios` (zlib licence; fetched and built outside the repository, the script's head says how): 16 settings and three other sentence orders. |
+| `experiments/merging_probe.py` | Model merging on the dialogue sentences: all at once over seven weights, one sentence at a time, with the merges nothing brought together left out, and (`--kato N`) the first N sentences with the grammar in a KATO node beside the run without KATO. |
+| `experiments/yardsticks.py` | What rules that learn nothing score on the probe: every word a variable, and every word that occurs at most k times. |
 | `examples/explore.py` | Any text, any settings, from the command line. |
 | `scripts/check_alignment.py` | The full alignment check: 502,184 of 502,184 predictions. About a minute. |
 | `tests/` | The reports are reproduced; the alignment is rebuilt; the invariants hold; the loop's templates, types and retirements are what they should be. The tests marked `through_api` also run against a KATO service. |
@@ -106,6 +121,13 @@ uv pip install --python .venv/bin/python drain3                 # only for the n
 ./run.sh experiments/sgd_probe.py --data ../sgd-data --only 23 24               # the probe with Spell's loop as the outer loop
 .venv/bin/python -I experiments/entropy_probe.py --data ../sgd-data             # the entropy measurements; about five minutes
 .venv/bin/python -I experiments/entropy_probe.py --data ../sgd-data --only kato # KATO's own next-event entropy; about 45 minutes
+.venv/bin/python experiments/formal_languages.py                                # model merging on its paper's example and languages; seconds
+.venv/bin/python -I experiments/yardsticks.py --data ../sgd-data                # the probe's yardsticks
+.venv/bin/python -I experiments/merging_probe.py --data ../sgd-data --shared 1.0 0.5 0.25   # model merging on the probe; about 25 minutes
+.venv/bin/python -I experiments/merging_probe.py --data ../sgd-data --weights --arriving 1.0 0.125   # one sentence at a time; about 15 minutes
+.venv/bin/python -I experiments/merging_probe.py --data ../sgd-data --weights --kato 150    # the grammar in a KATO node, first 150 sentences
+.venv/bin/python -I experiments/adios_reference.py --data ../sgd-data \
+    --program ../third-party/madios-build/ModifiedADIOS --work ../adios-run      # ADIOS; the script's head says how to build madios
 
 # any text, any settings
 ./run.sh examples/explore.py E4 verbose=1 span=stream markers=. slots=gap recall_threshold=0.5 unexplained=break
@@ -165,6 +187,13 @@ frequency, retired). It has to equal the in-process run's.
   patterns, stored and retired, both ways. The entropy of KATO's next-event distribution on the first 150
   probe sentences is the same both ways, number for number. A service takes `max_predictions` up to 10000
   only; the in-process node now refuses a larger one too. The rest of the follow-up has run in-process only.
+- Model merging (29 Nov). On the worked example of its source (Stolcke 1994, 4.3.2) best-first search looking
+  two steps ahead takes the six steps the thesis lists, in its order, and the likelihood after each agrees with
+  the thesis's to the second decimal for six of seven printed figures (the seventh, -8.71 there, is -8.69 here:
+  the iteration sits at -8.71 for over a hundred rounds first). With the grammar in a KATO node the search takes
+  the same steps and ends at the same grammar as without KATO: on that example, on a made-up corpus, and on the
+  first 150 and 500 probe sentences in-process; on the first 150 through a KATO service too (the setup above).
+  46 tests pass in-process and through the service. The full probe has run without KATO only.
 
 ## Licence
 

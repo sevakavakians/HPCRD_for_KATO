@@ -256,6 +256,12 @@ One thing to know before it is built: a symbol that carries its position makes t
 
 ## 9. Corrections and limits
 
+**Corrected on 29 Nov 2026.** Three things in this note are overtaken by `model-merging-and-adios-2026-11-29.md`.
+
+- Section 6 says of model merging that "its judge is in the bits KATO already returns". That was loose. KATO's fields of that kind describe one prediction; model merging's judge is about the whole grammar and has to be worked out from counts KATO does not keep.
+- ADIOS and model merging are listed below as not run. Both have been run since. Neither solves the problem of section 2.
+- A yardstick was missing. A rule that learns nothing, "a word that occurs at most 5 times is a variable", finds 16.1% of the marked values, which is what one rule per sentence finds. No figure in this note changes; the 16% reads differently.
+
 1. **One count in the summary of 26 Nov was off by one.** Sentences that joined the very first template were scored as having no rule. Spell, written in Python, finds 224 of the 1,388 values, not 223, and marks 4,011 variables, not 4,003. The percentages (16.1% and 5.6%) are unchanged. Nothing measured on KATO changes. The summary and the notes of 24 Nov carry the correction, and there is a test for it.
 2. **Thresholds were picked using the marked values.** Where that matters, the second half of the sentences is reported with a threshold picked on the first.
 3. **The probe counts six kinds of value.** "Variables marked" is therefore a price, not an error count.
