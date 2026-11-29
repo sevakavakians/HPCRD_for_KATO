@@ -1,0 +1,2572 @@
+{
+ "other orders": {
+  "eta 0.6, alpha 0.01, context 5, coverage 0.65": {
+   "every other sentence, then the rest": {
+    "all sentences": {
+     "class places": {
+      "share": 0.0,
+      "values": 1388,
+      "values inside a longer variable": 0.0,
+      "values that are exactly one variable": 0,
+      "variables marked": 3192,
+      "variables that are exactly a value": 0.0
+     },
+     "sentences": 3873,
+     "sentences with a class place": 0.517,
+     "sentences with a unit": 0.79,
+     "units of either kind": {
+      "share": 0.022,
+      "values": 1388,
+      "values inside a longer variable": 0.048,
+      "values that are exactly one variable": 30,
+      "variables marked": 9700,
+      "variables that are exactly a value": 0.003
+     },
+     "words under a unit": 0.454
+    },
+    "by kind": {
+     "city": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.0,
+      "values": 349
+     },
+     "cuisine": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.044,
+      "values": 227
+     },
+     "date": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.0,
+      "values": 165
+     },
+     "restaurant_name": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.0,
+      "values": 146
+     },
+     "time": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.048,
+      "values": 420
+     },
+     "title": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.0,
+      "values": 81
+     }
+    },
+    "grammar": {
+     "class members": 87,
+     "class places of one word": 0.874,
+     "classes": 27,
+     "classes with a pattern among their members": 4,
+     "largest class": 12,
+     "patterns": 83,
+     "patterns with a class inside": 31,
+     "units used in a sentence": 110
+    },
+    "seconds": 28.8,
+    "sentences that could be laid out in more than one way": 0,
+    "settings": {
+     "alpha": 0.01,
+     "context size": 5,
+     "coverage": 0.65,
+     "eta": 0.6
+    }
+   },
+   "last sentence first": {
+    "all sentences": {
+     "class places": {
+      "share": 0.0,
+      "values": 1388,
+      "values inside a longer variable": 0.0,
+      "values that are exactly one variable": 0,
+      "variables marked": 3416,
+      "variables that are exactly a value": 0.0
+     },
+     "sentences": 3873,
+     "sentences with a class place": 0.552,
+     "sentences with a unit": 0.798,
+     "units of either kind": {
+      "share": 0.056,
+      "values": 1388,
+      "values inside a longer variable": 0.005,
+      "values that are exactly one variable": 78,
+      "variables marked": 9975,
+      "variables that are exactly a value": 0.008
+     },
+     "words under a unit": 0.463
+    },
+    "by kind": {
+     "city": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.0,
+      "values": 349
+     },
+     "cuisine": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.044,
+      "values": 227
+     },
+     "date": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.0,
+      "values": 165
+     },
+     "restaurant_name": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.0,
+      "values": 146
+     },
+     "time": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.162,
+      "values": 420
+     },
+     "title": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.0,
+      "values": 81
+     }
+    },
+    "grammar": {
+     "class members": 92,
+     "class places of one word": 0.839,
+     "classes": 36,
+     "classes with a pattern among their members": 6,
+     "largest class": 7,
+     "patterns": 98,
+     "patterns with a class inside": 46,
+     "units used in a sentence": 134
+    },
+    "seconds": 29.8,
+    "sentences that could be laid out in more than one way": 0,
+    "settings": {
+     "alpha": 0.01,
+     "context size": 5,
+     "coverage": 0.65,
+     "eta": 0.6
+    }
+   },
+   "second half first": {
+    "all sentences": {
+     "class places": {
+      "share": 0.0,
+      "values": 1388,
+      "values inside a longer variable": 0.0,
+      "values that are exactly one variable": 0,
+      "variables marked": 3641,
+      "variables that are exactly a value": 0.0
+     },
+     "sentences": 3873,
+     "sentences with a class place": 0.482,
+     "sentences with a unit": 0.773,
+     "units of either kind": {
+      "share": 0.052,
+      "values": 1388,
+      "values inside a longer variable": 0.048,
+      "values that are exactly one variable": 72,
+      "variables marked": 10951,
+      "variables that are exactly a value": 0.007
+     },
+     "words under a unit": 0.447
+    },
+    "by kind": {
+     "city": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.0,
+      "values": 349
+     },
+     "cuisine": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.044,
+      "values": 227
+     },
+     "date": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.0,
+      "values": 165
+     },
+     "restaurant_name": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.0,
+      "values": 146
+     },
+     "time": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.148,
+      "values": 420
+     },
+     "title": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.0,
+      "values": 81
+     }
+    },
+    "grammar": {
+     "class members": 75,
+     "class places of one word": 0.94,
+     "classes": 26,
+     "classes with a pattern among their members": 5,
+     "largest class": 10,
+     "patterns": 94,
+     "patterns with a class inside": 34,
+     "units used in a sentence": 120
+    },
+    "seconds": 30.0,
+    "sentences that could be laid out in more than one way": 0,
+    "settings": {
+     "alpha": 0.01,
+     "context size": 5,
+     "coverage": 0.65,
+     "eta": 0.6
+    }
+   }
+  },
+  "eta 0.9, alpha 0.01, context 5, coverage 0.65": {
+   "every other sentence, then the rest": {
+    "all sentences": {
+     "class places": {
+      "share": 0.003,
+      "values": 1388,
+      "values inside a longer variable": 0.001,
+      "values that are exactly one variable": 4,
+      "variables marked": 4221,
+      "variables that are exactly a value": 0.001
+     },
+     "sentences": 3873,
+     "sentences with a class place": 0.598,
+     "sentences with a unit": 0.827,
+     "units of either kind": {
+      "share": 0.093,
+      "values": 1388,
+      "values inside a longer variable": 0.12,
+      "values that are exactly one variable": 129,
+      "variables marked": 11726,
+      "variables that are exactly a value": 0.011
+     },
+     "words under a unit": 0.523
+    },
+    "by kind": {
+     "city": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.0,
+      "values": 349
+     },
+     "cuisine": {
+      "exactly one class place": 0.013,
+      "exactly one unit": 0.075,
+      "values": 227
+     },
+     "date": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.0,
+      "values": 165
+     },
+     "restaurant_name": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.0,
+      "values": 146
+     },
+     "time": {
+      "exactly one class place": 0.002,
+      "exactly one unit": 0.257,
+      "values": 420
+     },
+     "title": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.049,
+      "values": 81
+     }
+    },
+    "grammar": {
+     "class members": 153,
+     "class places of one word": 0.863,
+     "classes": 45,
+     "classes with a pattern among their members": 12,
+     "largest class": 12,
+     "patterns": 142,
+     "patterns with a class inside": 56,
+     "units used in a sentence": 187
+    },
+    "seconds": 28.6,
+    "sentences that could be laid out in more than one way": 0,
+    "settings": {
+     "alpha": 0.01,
+     "context size": 5,
+     "coverage": 0.65,
+     "eta": 0.9
+    }
+   },
+   "last sentence first": {
+    "all sentences": {
+     "class places": {
+      "share": 0.009,
+      "values": 1388,
+      "values inside a longer variable": 0.001,
+      "values that are exactly one variable": 12,
+      "variables marked": 6003,
+      "variables that are exactly a value": 0.002
+     },
+     "sentences": 3873,
+     "sentences with a class place": 0.681,
+     "sentences with a unit": 0.835,
+     "units of either kind": {
+      "share": 0.104,
+      "values": 1388,
+      "values inside a longer variable": 0.128,
+      "values that are exactly one variable": 144,
+      "variables marked": 13909,
+      "variables that are exactly a value": 0.01
+     },
+     "words under a unit": 0.537
+    },
+    "by kind": {
+     "city": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.0,
+      "values": 349
+     },
+     "cuisine": {
+      "exactly one class place": 0.022,
+      "exactly one unit": 0.084,
+      "values": 227
+     },
+     "date": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.018,
+      "values": 165
+     },
+     "restaurant_name": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.0,
+      "values": 146
+     },
+     "time": {
+      "exactly one class place": 0.017,
+      "exactly one unit": 0.281,
+      "values": 420
+     },
+     "title": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.049,
+      "values": 81
+     }
+    },
+    "grammar": {
+     "class members": 214,
+     "class places of one word": 0.845,
+     "classes": 59,
+     "classes with a pattern among their members": 17,
+     "largest class": 12,
+     "patterns": 140,
+     "patterns with a class inside": 71,
+     "units used in a sentence": 199
+    },
+    "seconds": 30.3,
+    "sentences that could be laid out in more than one way": 0,
+    "settings": {
+     "alpha": 0.01,
+     "context size": 5,
+     "coverage": 0.65,
+     "eta": 0.9
+    }
+   },
+   "second half first": {
+    "all sentences": {
+     "class places": {
+      "share": 0.001,
+      "values": 1388,
+      "values inside a longer variable": 0.0,
+      "values that are exactly one variable": 2,
+      "variables marked": 5547,
+      "variables that are exactly a value": 0.0
+     },
+     "sentences": 3873,
+     "sentences with a class place": 0.702,
+     "sentences with a unit": 0.836,
+     "units of either kind": {
+      "share": 0.118,
+      "values": 1388,
+      "values inside a longer variable": 0.11,
+      "values that are exactly one variable": 164,
+      "variables marked": 13488,
+      "variables that are exactly a value": 0.012
+     },
+     "words under a unit": 0.524
+    },
+    "by kind": {
+     "city": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.0,
+      "values": 349
+     },
+     "cuisine": {
+      "exactly one class place": 0.009,
+      "exactly one unit": 0.07,
+      "values": 227
+     },
+     "date": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.0,
+      "values": 165
+     },
+     "restaurant_name": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.0,
+      "values": 146
+     },
+     "time": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.333,
+      "values": 420
+     },
+     "title": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.099,
+      "values": 81
+     }
+    },
+    "grammar": {
+     "class members": 147,
+     "class places of one word": 0.919,
+     "classes": 50,
+     "classes with a pattern among their members": 11,
+     "largest class": 10,
+     "patterns": 136,
+     "patterns with a class inside": 53,
+     "units used in a sentence": 186
+    },
+    "seconds": 29.8,
+    "sentences that could be laid out in more than one way": 0,
+    "settings": {
+     "alpha": 0.01,
+     "context size": 5,
+     "coverage": 0.65,
+     "eta": 0.9
+    }
+   }
+  },
+  "eta 0.9, alpha 0.1, context 4, coverage 0.65": {
+   "every other sentence, then the rest": {
+    "all sentences": {
+     "class places": {
+      "share": 0.182,
+      "values": 1388,
+      "values inside a longer variable": 0.011,
+      "values that are exactly one variable": 252,
+      "variables marked": 7839,
+      "variables that are exactly a value": 0.032
+     },
+     "sentences": 3873,
+     "sentences with a class place": 0.802,
+     "sentences with a unit": 0.886,
+     "units of either kind": {
+      "share": 0.279,
+      "values": 1388,
+      "values inside a longer variable": 0.199,
+      "values that are exactly one variable": 387,
+      "variables marked": 16585,
+      "variables that are exactly a value": 0.023
+     },
+     "words under a unit": 0.623
+    },
+    "by kind": {
+     "city": {
+      "exactly one class place": 0.573,
+      "exactly one unit": 0.587,
+      "values": 349
+     },
+     "cuisine": {
+      "exactly one class place": 0.097,
+      "exactly one unit": 0.238,
+      "values": 227
+     },
+     "date": {
+      "exactly one class place": 0.018,
+      "exactly one unit": 0.176,
+      "values": 165
+     },
+     "restaurant_name": {
+      "exactly one class place": 0.041,
+      "exactly one unit": 0.048,
+      "values": 146
+     },
+     "time": {
+      "exactly one class place": 0.05,
+      "exactly one unit": 0.169,
+      "values": 420
+     },
+     "title": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.259,
+      "values": 81
+     }
+    },
+    "grammar": {
+     "class members": 558,
+     "class places of one word": 0.799,
+     "classes": 124,
+     "classes with a pattern among their members": 53,
+     "largest class": 30,
+     "patterns": 232,
+     "patterns with a class inside": 132,
+     "units used in a sentence": 356
+    },
+    "seconds": 44.3,
+    "sentences that could be laid out in more than one way": 0,
+    "settings": {
+     "alpha": 0.1,
+     "context size": 4,
+     "coverage": 0.65,
+     "eta": 0.9
+    }
+   },
+   "last sentence first": {
+    "all sentences": {
+     "class places": {
+      "share": 0.162,
+      "values": 1388,
+      "values inside a longer variable": 0.001,
+      "values that are exactly one variable": 225,
+      "variables marked": 9078,
+      "variables that are exactly a value": 0.025
+     },
+     "sentences": 3873,
+     "sentences with a class place": 0.805,
+     "sentences with a unit": 0.893,
+     "units of either kind": {
+      "share": 0.372,
+      "values": 1388,
+      "values inside a longer variable": 0.203,
+      "values that are exactly one variable": 516,
+      "variables marked": 18258,
+      "variables that are exactly a value": 0.028
+     },
+     "words under a unit": 0.632
+    },
+    "by kind": {
+     "city": {
+      "exactly one class place": 0.441,
+      "exactly one unit": 0.473,
+      "values": 349
+     },
+     "cuisine": {
+      "exactly one class place": 0.079,
+      "exactly one unit": 0.247,
+      "values": 227
+     },
+     "date": {
+      "exactly one class place": 0.067,
+      "exactly one unit": 0.176,
+      "values": 165
+     },
+     "restaurant_name": {
+      "exactly one class place": 0.021,
+      "exactly one unit": 0.027,
+      "values": 146
+     },
+     "time": {
+      "exactly one class place": 0.093,
+      "exactly one unit": 0.574,
+      "values": 420
+     },
+     "title": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.259,
+      "values": 81
+     }
+    },
+    "grammar": {
+     "class members": 501,
+     "class places of one word": 0.761,
+     "classes": 97,
+     "classes with a pattern among their members": 38,
+     "largest class": 36,
+     "patterns": 188,
+     "patterns with a class inside": 97,
+     "units used in a sentence": 285
+    },
+    "seconds": 46.8,
+    "sentences that could be laid out in more than one way": 0,
+    "settings": {
+     "alpha": 0.1,
+     "context size": 4,
+     "coverage": 0.65,
+     "eta": 0.9
+    }
+   },
+   "second half first": {
+    "all sentences": {
+     "class places": {
+      "share": 0.189,
+      "values": 1388,
+      "values inside a longer variable": 0.01,
+      "values that are exactly one variable": 262,
+      "variables marked": 8511,
+      "variables that are exactly a value": 0.031
+     },
+     "sentences": 3873,
+     "sentences with a class place": 0.793,
+     "sentences with a unit": 0.885,
+     "units of either kind": {
+      "share": 0.352,
+      "values": 1388,
+      "values inside a longer variable": 0.143,
+      "values that are exactly one variable": 489,
+      "variables marked": 17616,
+      "variables that are exactly a value": 0.028
+     },
+     "words under a unit": 0.618
+    },
+    "by kind": {
+     "city": {
+      "exactly one class place": 0.484,
+      "exactly one unit": 0.519,
+      "values": 349
+     },
+     "cuisine": {
+      "exactly one class place": 0.066,
+      "exactly one unit": 0.233,
+      "values": 227
+     },
+     "date": {
+      "exactly one class place": 0.206,
+      "exactly one unit": 0.37,
+      "values": 165
+     },
+     "restaurant_name": {
+      "exactly one class place": 0.021,
+      "exactly one unit": 0.027,
+      "values": 146
+     },
+     "time": {
+      "exactly one class place": 0.098,
+      "exactly one unit": 0.398,
+      "values": 420
+     },
+     "title": {
+      "exactly one class place": 0.0,
+      "exactly one unit": 0.284,
+      "values": 81
+     }
+    },
+    "grammar": {
+     "class members": 503,
+     "class places of one word": 0.768,
+     "classes": 123,
+     "classes with a pattern among their members": 52,
+     "largest class": 40,
+     "patterns": 228,
+     "patterns with a class inside": 128,
+     "units used in a sentence": 351
+    },
+    "seconds": 44.0,
+    "sentences that could be laid out in more than one way": 0,
+    "settings": {
+     "alpha": 0.1,
+     "context size": 4,
+     "coverage": 0.65,
+     "eta": 0.9
+    }
+   }
+  }
+ },
+ "program": "madios, commit acef9d7a7c853e35feaa6ec16bab32d58ba637ca",
+ "runs": {
+  "eta 0.6, alpha 0.01, context 3, coverage 0.65": {
+   "all sentences": {
+    "class places": {
+     "share": 0.028,
+     "values": 1388,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 39,
+     "variables marked": 6512,
+     "variables that are exactly a value": 0.006
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.727,
+    "sentences with a unit": 0.844,
+    "units of either kind": {
+     "share": 0.164,
+     "values": 1388,
+     "values inside a longer variable": 0.091,
+     "values that are exactly one variable": 228,
+     "variables marked": 13627,
+     "variables that are exactly a value": 0.017
+    },
+    "words under a unit": 0.515
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.112,
+     "exactly one unit": 0.155,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.044,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.115,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.345,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.031,
+     "values": 622,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 19,
+     "variables marked": 3115,
+     "variables that are exactly a value": 0.006
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.73,
+    "sentences with a unit": 0.854,
+    "units of either kind": {
+     "share": 0.183,
+     "values": 622,
+     "values inside a longer variable": 0.084,
+     "values that are exactly one variable": 114,
+     "variables marked": 6632,
+     "variables that are exactly a value": 0.017
+    },
+    "words under a unit": 0.52
+   },
+   "grammar": {
+    "class members": 278,
+    "class places of one word": 0.76,
+    "classes": 59,
+    "classes with a pattern among their members": 22,
+    "largest class": 25,
+    "patterns": 88,
+    "patterns with a class inside": 60,
+    "units used in a sentence": 147
+   },
+   "second half": {
+    "class places": {
+     "share": 0.026,
+     "values": 766,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 20,
+     "variables marked": 3397,
+     "variables that are exactly a value": 0.006
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.724,
+    "sentences with a unit": 0.834,
+    "units of either kind": {
+     "share": 0.149,
+     "values": 766,
+     "values inside a longer variable": 0.098,
+     "values that are exactly one variable": 114,
+     "variables marked": 6995,
+     "variables that are exactly a value": 0.016
+    },
+    "words under a unit": 0.51
+   },
+   "seconds": 45.4,
+   "sentences that could be laid out in more than one way": 0,
+   "settings": {
+    "alpha": 0.01,
+    "context size": 3,
+    "coverage": 0.65,
+    "eta": 0.6
+   }
+  },
+  "eta 0.6, alpha 0.01, context 4, coverage 0.65": {
+   "all sentences": {
+    "class places": {
+     "share": 0.009,
+     "values": 1388,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 12,
+     "variables marked": 4261,
+     "variables that are exactly a value": 0.003
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.651,
+    "sentences with a unit": 0.811,
+    "units of either kind": {
+     "share": 0.073,
+     "values": 1388,
+     "values inside a longer variable": 0.101,
+     "values that are exactly one variable": 102,
+     "variables marked": 10680,
+     "variables that are exactly a value": 0.01
+    },
+    "words under a unit": 0.466
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.031,
+     "exactly one unit": 0.075,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.103,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.012,
+     "exactly one unit": 0.162,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.013,
+     "values": 622,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 8,
+     "variables marked": 2136,
+     "variables that are exactly a value": 0.004
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.658,
+    "sentences with a unit": 0.812,
+    "units of either kind": {
+     "share": 0.096,
+     "values": 622,
+     "values inside a longer variable": 0.098,
+     "values that are exactly one variable": 60,
+     "variables marked": 5313,
+     "variables that are exactly a value": 0.011
+    },
+    "words under a unit": 0.468
+   },
+   "grammar": {
+    "class members": 175,
+    "class places of one word": 0.824,
+    "classes": 42,
+    "classes with a pattern among their members": 12,
+    "largest class": 19,
+    "patterns": 79,
+    "patterns with a class inside": 44,
+    "units used in a sentence": 121
+   },
+   "second half": {
+    "class places": {
+     "share": 0.005,
+     "values": 766,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 4,
+     "variables marked": 2125,
+     "variables that are exactly a value": 0.002
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.644,
+    "sentences with a unit": 0.809,
+    "units of either kind": {
+     "share": 0.055,
+     "values": 766,
+     "values inside a longer variable": 0.103,
+     "values that are exactly one variable": 42,
+     "variables marked": 5367,
+     "variables that are exactly a value": 0.008
+    },
+    "words under a unit": 0.464
+   },
+   "seconds": 42.4,
+   "sentences that could be laid out in more than one way": 0,
+   "settings": {
+    "alpha": 0.01,
+    "context size": 4,
+    "coverage": 0.65,
+    "eta": 0.6
+   }
+  },
+  "eta 0.6, alpha 0.01, context 5, coverage 0.65": {
+   "all sentences": {
+    "class places": {
+     "share": 0.0,
+     "values": 1388,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 0,
+     "variables marked": 2657,
+     "variables that are exactly a value": 0.0
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.487,
+    "sentences with a unit": 0.781,
+    "units of either kind": {
+     "share": 0.007,
+     "values": 1388,
+     "values inside a longer variable": 0.079,
+     "values that are exactly one variable": 10,
+     "variables marked": 8811,
+     "variables that are exactly a value": 0.001
+    },
+    "words under a unit": 0.449
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.044,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.0,
+     "values": 622,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 0,
+     "variables marked": 1343,
+     "variables that are exactly a value": 0.0
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.501,
+    "sentences with a unit": 0.791,
+    "units of either kind": {
+     "share": 0.011,
+     "values": 622,
+     "values inside a longer variable": 0.066,
+     "values that are exactly one variable": 7,
+     "variables marked": 4404,
+     "variables that are exactly a value": 0.002
+    },
+    "words under a unit": 0.454
+   },
+   "grammar": {
+    "class members": 60,
+    "class places of one word": 0.836,
+    "classes": 22,
+    "classes with a pattern among their members": 4,
+    "largest class": 12,
+    "patterns": 89,
+    "patterns with a class inside": 32,
+    "units used in a sentence": 111
+   },
+   "second half": {
+    "class places": {
+     "share": 0.0,
+     "values": 766,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 0,
+     "variables marked": 1314,
+     "variables that are exactly a value": 0.0
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.474,
+    "sentences with a unit": 0.772,
+    "units of either kind": {
+     "share": 0.004,
+     "values": 766,
+     "values inside a longer variable": 0.089,
+     "values that are exactly one variable": 3,
+     "variables marked": 4407,
+     "variables that are exactly a value": 0.001
+    },
+    "words under a unit": 0.443
+   },
+   "seconds": 18.1,
+   "sentences that could be laid out in more than one way": 0,
+   "settings": {
+    "alpha": 0.01,
+    "context size": 5,
+    "coverage": 0.65,
+    "eta": 0.6
+   }
+  },
+  "eta 0.6, alpha 0.01, context 6, coverage 0.65": {
+   "all sentences": {
+    "class places": {
+     "share": 0.0,
+     "values": 1388,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 0,
+     "variables marked": 1791,
+     "variables that are exactly a value": 0.0
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.368,
+    "sentences with a unit": 0.78,
+    "units of either kind": {
+     "share": 0.007,
+     "values": 1388,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 10,
+     "variables marked": 7811,
+     "variables that are exactly a value": 0.001
+    },
+    "words under a unit": 0.432
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.044,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.0,
+     "values": 622,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 0,
+     "variables marked": 891,
+     "variables that are exactly a value": 0.0
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.373,
+    "sentences with a unit": 0.789,
+    "units of either kind": {
+     "share": 0.011,
+     "values": 622,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 7,
+     "variables marked": 3905,
+     "variables that are exactly a value": 0.002
+    },
+    "words under a unit": 0.438
+   },
+   "grammar": {
+    "class members": 32,
+    "class places of one word": 0.849,
+    "classes": 15,
+    "classes with a pattern among their members": 4,
+    "largest class": 3,
+    "patterns": 88,
+    "patterns with a class inside": 23,
+    "units used in a sentence": 103
+   },
+   "second half": {
+    "class places": {
+     "share": 0.0,
+     "values": 766,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 0,
+     "variables marked": 900,
+     "variables that are exactly a value": 0.0
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.363,
+    "sentences with a unit": 0.771,
+    "units of either kind": {
+     "share": 0.004,
+     "values": 766,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 3,
+     "variables marked": 3906,
+     "variables that are exactly a value": 0.001
+    },
+    "words under a unit": 0.427
+   },
+   "seconds": 20.4,
+   "sentences that could be laid out in more than one way": 0,
+   "settings": {
+    "alpha": 0.01,
+    "context size": 6,
+    "coverage": 0.65,
+    "eta": 0.6
+   }
+  },
+  "eta 0.6, alpha 0.1, context 3, coverage 0.65": {
+   "all sentences": {
+    "class places": {
+     "share": 0.151,
+     "values": 1388,
+     "values inside a longer variable": 0.017,
+     "values that are exactly one variable": 209,
+     "variables marked": 8057,
+     "variables that are exactly a value": 0.026
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.772,
+    "sentences with a unit": 0.867,
+    "units of either kind": {
+     "share": 0.276,
+     "values": 1388,
+     "values inside a longer variable": 0.141,
+     "values that are exactly one variable": 383,
+     "variables marked": 16145,
+     "variables that are exactly a value": 0.024
+    },
+    "words under a unit": 0.583
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.464,
+     "exactly one unit": 0.476,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.115,
+     "exactly one unit": 0.159,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.127,
+     "exactly one unit": 0.164,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.367,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.182,
+     "values": 622,
+     "values inside a longer variable": 0.018,
+     "values that are exactly one variable": 113,
+     "variables marked": 4002,
+     "variables that are exactly a value": 0.028
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.79,
+    "sentences with a unit": 0.88,
+    "units of either kind": {
+     "share": 0.336,
+     "values": 622,
+     "values inside a longer variable": 0.133,
+     "values that are exactly one variable": 209,
+     "variables marked": 7991,
+     "variables that are exactly a value": 0.026
+    },
+    "words under a unit": 0.587
+   },
+   "grammar": {
+    "class members": 490,
+    "class places of one word": 0.732,
+    "classes": 95,
+    "classes with a pattern among their members": 40,
+    "largest class": 33,
+    "patterns": 136,
+    "patterns with a class inside": 97,
+    "units used in a sentence": 231
+   },
+   "second half": {
+    "class places": {
+     "share": 0.125,
+     "values": 766,
+     "values inside a longer variable": 0.017,
+     "values that are exactly one variable": 96,
+     "variables marked": 4055,
+     "variables that are exactly a value": 0.024
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.753,
+    "sentences with a unit": 0.854,
+    "units of either kind": {
+     "share": 0.227,
+     "values": 766,
+     "values inside a longer variable": 0.148,
+     "values that are exactly one variable": 174,
+     "variables marked": 8154,
+     "variables that are exactly a value": 0.021
+    },
+    "words under a unit": 0.579
+   },
+   "seconds": 44.4,
+   "sentences that could be laid out in more than one way": 0,
+   "settings": {
+    "alpha": 0.1,
+    "context size": 3,
+    "coverage": 0.65,
+    "eta": 0.6
+   }
+  },
+  "eta 0.6, alpha 0.1, context 4, coverage 0.65": {
+   "all sentences": {
+    "class places": {
+     "share": 0.068,
+     "values": 1388,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 94,
+     "variables marked": 5881,
+     "variables that are exactly a value": 0.016
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.688,
+    "sentences with a unit": 0.839,
+    "units of either kind": {
+     "share": 0.18,
+     "values": 1388,
+     "values inside a longer variable": 0.13,
+     "values that are exactly one variable": 250,
+     "variables marked": 13413,
+     "variables that are exactly a value": 0.019
+    },
+    "words under a unit": 0.547
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.178,
+     "exactly one unit": 0.178,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.044,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.194,
+     "exactly one unit": 0.2,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.007,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.326,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.086,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.079,
+     "values": 622,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 49,
+     "variables marked": 2958,
+     "variables that are exactly a value": 0.017
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.707,
+    "sentences with a unit": 0.851,
+    "units of either kind": {
+     "share": 0.198,
+     "values": 622,
+     "values inside a longer variable": 0.135,
+     "values that are exactly one variable": 123,
+     "variables marked": 6662,
+     "variables that are exactly a value": 0.018
+    },
+    "words under a unit": 0.55
+   },
+   "grammar": {
+    "class members": 251,
+    "class places of one word": 0.775,
+    "classes": 67,
+    "classes with a pattern among their members": 22,
+    "largest class": 36,
+    "patterns": 145,
+    "patterns with a class inside": 78,
+    "units used in a sentence": 212
+   },
+   "second half": {
+    "class places": {
+     "share": 0.059,
+     "values": 766,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 45,
+     "variables marked": 2923,
+     "variables that are exactly a value": 0.015
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.67,
+    "sentences with a unit": 0.828,
+    "units of either kind": {
+     "share": 0.166,
+     "values": 766,
+     "values inside a longer variable": 0.127,
+     "values that are exactly one variable": 127,
+     "variables marked": 6751,
+     "variables that are exactly a value": 0.019
+    },
+    "words under a unit": 0.543
+   },
+   "seconds": 55.2,
+   "sentences that could be laid out in more than one way": 0,
+   "settings": {
+    "alpha": 0.1,
+    "context size": 4,
+    "coverage": 0.65,
+    "eta": 0.6
+   }
+  },
+  "eta 0.6, alpha 0.1, context 5, coverage 0.65": {
+   "all sentences": {
+    "class places": {
+     "share": 0.0,
+     "values": 1388,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 0,
+     "variables marked": 4422,
+     "variables that are exactly a value": 0.0
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.589,
+    "sentences with a unit": 0.836,
+    "units of either kind": {
+     "share": 0.03,
+     "values": 1388,
+     "values inside a longer variable": 0.063,
+     "values that are exactly one variable": 42,
+     "variables marked": 11804,
+     "variables that are exactly a value": 0.004
+    },
+    "words under a unit": 0.526
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.044,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.076,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.0,
+     "values": 622,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 0,
+     "variables marked": 2272,
+     "variables that are exactly a value": 0.0
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.616,
+    "sentences with a unit": 0.853,
+    "units of either kind": {
+     "share": 0.037,
+     "values": 622,
+     "values inside a longer variable": 0.056,
+     "values that are exactly one variable": 23,
+     "variables marked": 5937,
+     "variables that are exactly a value": 0.004
+    },
+    "words under a unit": 0.531
+   },
+   "grammar": {
+    "class members": 81,
+    "class places of one word": 0.758,
+    "classes": 33,
+    "classes with a pattern among their members": 11,
+    "largest class": 6,
+    "patterns": 148,
+    "patterns with a class inside": 59,
+    "units used in a sentence": 181
+   },
+   "second half": {
+    "class places": {
+     "share": 0.0,
+     "values": 766,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 0,
+     "variables marked": 2150,
+     "variables that are exactly a value": 0.0
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.562,
+    "sentences with a unit": 0.819,
+    "units of either kind": {
+     "share": 0.025,
+     "values": 766,
+     "values inside a longer variable": 0.068,
+     "values that are exactly one variable": 19,
+     "variables marked": 5867,
+     "variables that are exactly a value": 0.003
+    },
+    "words under a unit": 0.521
+   },
+   "seconds": 28.2,
+   "sentences that could be laid out in more than one way": 0,
+   "settings": {
+    "alpha": 0.1,
+    "context size": 5,
+    "coverage": 0.65,
+    "eta": 0.6
+   }
+  },
+  "eta 0.6, alpha 0.1, context 6, coverage 0.65": {
+   "all sentences": {
+    "class places": {
+     "share": 0.0,
+     "values": 1388,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 0,
+     "variables marked": 2187,
+     "variables that are exactly a value": 0.0
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.4,
+    "sentences with a unit": 0.836,
+    "units of either kind": {
+     "share": 0.007,
+     "values": 1388,
+     "values inside a longer variable": 0.051,
+     "values that are exactly one variable": 10,
+     "variables marked": 9629,
+     "variables that are exactly a value": 0.001
+    },
+    "words under a unit": 0.495
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.044,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.0,
+     "values": 622,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 0,
+     "variables marked": 1041,
+     "variables that are exactly a value": 0.0
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.398,
+    "sentences with a unit": 0.848,
+    "units of either kind": {
+     "share": 0.011,
+     "values": 622,
+     "values inside a longer variable": 0.043,
+     "values that are exactly one variable": 7,
+     "variables marked": 4677,
+     "variables that are exactly a value": 0.001
+    },
+    "words under a unit": 0.499
+   },
+   "grammar": {
+    "class members": 28,
+    "class places of one word": 0.899,
+    "classes": 14,
+    "classes with a pattern among their members": 5,
+    "largest class": 2,
+    "patterns": 140,
+    "patterns with a class inside": 34,
+    "units used in a sentence": 154
+   },
+   "second half": {
+    "class places": {
+     "share": 0.0,
+     "values": 766,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 0,
+     "variables marked": 1146,
+     "variables that are exactly a value": 0.0
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.403,
+    "sentences with a unit": 0.824,
+    "units of either kind": {
+     "share": 0.004,
+     "values": 766,
+     "values inside a longer variable": 0.057,
+     "values that are exactly one variable": 3,
+     "variables marked": 4952,
+     "variables that are exactly a value": 0.001
+    },
+    "words under a unit": 0.491
+   },
+   "seconds": 20.6,
+   "sentences that could be laid out in more than one way": 0,
+   "settings": {
+    "alpha": 0.1,
+    "context size": 6,
+    "coverage": 0.65,
+    "eta": 0.6
+   }
+  },
+  "eta 0.9, alpha 0.01, context 3, coverage 0.65": {
+   "all sentences": {
+    "class places": {
+     "share": 0.149,
+     "values": 1388,
+     "values inside a longer variable": 0.022,
+     "values that are exactly one variable": 207,
+     "variables marked": 9384,
+     "variables that are exactly a value": 0.022
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.869,
+    "sentences with a unit": 0.887,
+    "units of either kind": {
+     "share": 0.267,
+     "values": 1388,
+     "values inside a longer variable": 0.182,
+     "values that are exactly one variable": 371,
+     "variables marked": 18224,
+     "variables that are exactly a value": 0.02
+    },
+    "words under a unit": 0.618
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.464,
+     "exactly one unit": 0.51,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.132,
+     "exactly one unit": 0.194,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.055,
+     "exactly one unit": 0.176,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.014,
+     "exactly one unit": 0.267,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.099,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.178,
+     "values": 622,
+     "values inside a longer variable": 0.024,
+     "values that are exactly one variable": 111,
+     "variables marked": 4607,
+     "variables that are exactly a value": 0.024
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.877,
+    "sentences with a unit": 0.898,
+    "units of either kind": {
+     "share": 0.323,
+     "values": 622,
+     "values inside a longer variable": 0.178,
+     "values that are exactly one variable": 201,
+     "variables marked": 8990,
+     "variables that are exactly a value": 0.022
+    },
+    "words under a unit": 0.622
+   },
+   "grammar": {
+    "class members": 572,
+    "class places of one word": 0.781,
+    "classes": 107,
+    "classes with a pattern among their members": 41,
+    "largest class": 33,
+    "patterns": 149,
+    "patterns with a class inside": 111,
+    "units used in a sentence": 256
+   },
+   "second half": {
+    "class places": {
+     "share": 0.125,
+     "values": 766,
+     "values inside a longer variable": 0.021,
+     "values that are exactly one variable": 96,
+     "variables marked": 4777,
+     "variables that are exactly a value": 0.02
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.862,
+    "sentences with a unit": 0.876,
+    "units of either kind": {
+     "share": 0.222,
+     "values": 766,
+     "values inside a longer variable": 0.184,
+     "values that are exactly one variable": 170,
+     "variables marked": 9234,
+     "variables that are exactly a value": 0.018
+    },
+    "words under a unit": 0.613
+   },
+   "seconds": 44.2,
+   "sentences that could be laid out in more than one way": 0,
+   "settings": {
+    "alpha": 0.01,
+    "context size": 3,
+    "coverage": 0.65,
+    "eta": 0.9
+   }
+  },
+  "eta 0.9, alpha 0.01, context 4, coverage 0.65": {
+   "all sentences": {
+    "class places": {
+     "share": 0.058,
+     "values": 1388,
+     "values inside a longer variable": 0.001,
+     "values that are exactly one variable": 80,
+     "variables marked": 6838,
+     "variables that are exactly a value": 0.012
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.761,
+    "sentences with a unit": 0.863,
+    "units of either kind": {
+     "share": 0.215,
+     "values": 1388,
+     "values inside a longer variable": 0.133,
+     "values that are exactly one variable": 299,
+     "variables marked": 14856,
+     "variables that are exactly a value": 0.02
+    },
+    "words under a unit": 0.571
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.189,
+     "exactly one unit": 0.261,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.018,
+     "exactly one unit": 0.079,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.042,
+     "exactly one unit": 0.212,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.021,
+     "exactly one unit": 0.027,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.333,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.136,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.063,
+     "values": 622,
+     "values inside a longer variable": 0.002,
+     "values that are exactly one variable": 39,
+     "variables marked": 3509,
+     "variables that are exactly a value": 0.011
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.785,
+    "sentences with a unit": 0.871,
+    "units of either kind": {
+     "share": 0.235,
+     "values": 622,
+     "values inside a longer variable": 0.143,
+     "values that are exactly one variable": 146,
+     "variables marked": 7484,
+     "variables that are exactly a value": 0.02
+    },
+    "words under a unit": 0.574
+   },
+   "grammar": {
+    "class members": 356,
+    "class places of one word": 0.802,
+    "classes": 84,
+    "classes with a pattern among their members": 31,
+    "largest class": 37,
+    "patterns": 146,
+    "patterns with a class inside": 85,
+    "units used in a sentence": 230
+   },
+   "second half": {
+    "class places": {
+     "share": 0.054,
+     "values": 766,
+     "values inside a longer variable": 0.001,
+     "values that are exactly one variable": 41,
+     "variables marked": 3329,
+     "variables that are exactly a value": 0.012
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.738,
+    "sentences with a unit": 0.854,
+    "units of either kind": {
+     "share": 0.2,
+     "values": 766,
+     "values inside a longer variable": 0.125,
+     "values that are exactly one variable": 153,
+     "variables marked": 7372,
+     "variables that are exactly a value": 0.021
+    },
+    "words under a unit": 0.567
+   },
+   "seconds": 57.0,
+   "sentences that could be laid out in more than one way": 0,
+   "settings": {
+    "alpha": 0.01,
+    "context size": 4,
+    "coverage": 0.65,
+    "eta": 0.9
+   }
+  },
+  "eta 0.9, alpha 0.01, context 5, coverage 0.65": {
+   "all sentences": {
+    "class places": {
+     "share": 0.0,
+     "values": 1388,
+     "values inside a longer variable": 0.001,
+     "values that are exactly one variable": 0,
+     "variables marked": 3660,
+     "variables that are exactly a value": 0.0
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.615,
+    "sentences with a unit": 0.84,
+    "units of either kind": {
+     "share": 0.061,
+     "values": 1388,
+     "values inside a longer variable": 0.126,
+     "values that are exactly one variable": 85,
+     "variables marked": 11110,
+     "variables that are exactly a value": 0.008
+    },
+    "words under a unit": 0.515
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.062,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.16,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.049,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.0,
+     "values": 622,
+     "values inside a longer variable": 0.002,
+     "values that are exactly one variable": 0,
+     "variables marked": 1818,
+     "variables that are exactly a value": 0.0
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.627,
+    "sentences with a unit": 0.852,
+    "units of either kind": {
+     "share": 0.082,
+     "values": 622,
+     "values inside a longer variable": 0.138,
+     "values that are exactly one variable": 51,
+     "variables marked": 5473,
+     "variables that are exactly a value": 0.009
+    },
+    "words under a unit": 0.516
+   },
+   "grammar": {
+    "class members": 107,
+    "class places of one word": 0.863,
+    "classes": 39,
+    "classes with a pattern among their members": 9,
+    "largest class": 9,
+    "patterns": 145,
+    "patterns with a class inside": 55,
+    "units used in a sentence": 184
+   },
+   "second half": {
+    "class places": {
+     "share": 0.0,
+     "values": 766,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 0,
+     "variables marked": 1842,
+     "variables that are exactly a value": 0.0
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.603,
+    "sentences with a unit": 0.828,
+    "units of either kind": {
+     "share": 0.044,
+     "values": 766,
+     "values inside a longer variable": 0.116,
+     "values that are exactly one variable": 34,
+     "variables marked": 5637,
+     "variables that are exactly a value": 0.006
+    },
+    "words under a unit": 0.514
+   },
+   "seconds": 28.0,
+   "sentences that could be laid out in more than one way": 0,
+   "settings": {
+    "alpha": 0.01,
+    "context size": 5,
+    "coverage": 0.65,
+    "eta": 0.9
+   }
+  },
+  "eta 0.9, alpha 0.01, context 6, coverage 0.65": {
+   "all sentences": {
+    "class places": {
+     "share": 0.0,
+     "values": 1388,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 0,
+     "variables marked": 2917,
+     "variables that are exactly a value": 0.0
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.532,
+    "sentences with a unit": 0.834,
+    "units of either kind": {
+     "share": 0.017,
+     "values": 1388,
+     "values inside a longer variable": 0.063,
+     "values that are exactly one variable": 24,
+     "variables marked": 10084,
+     "variables that are exactly a value": 0.002
+    },
+    "words under a unit": 0.505
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.062,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.014,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.049,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.0,
+     "values": 622,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 0,
+     "variables marked": 1448,
+     "variables that are exactly a value": 0.0
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.528,
+    "sentences with a unit": 0.843,
+    "units of either kind": {
+     "share": 0.023,
+     "values": 622,
+     "values inside a longer variable": 0.061,
+     "values that are exactly one variable": 14,
+     "variables marked": 4954,
+     "variables that are exactly a value": 0.003
+    },
+    "words under a unit": 0.506
+   },
+   "grammar": {
+    "class members": 47,
+    "class places of one word": 0.821,
+    "classes": 22,
+    "classes with a pattern among their members": 4,
+    "largest class": 4,
+    "patterns": 141,
+    "patterns with a class inside": 40,
+    "units used in a sentence": 163
+   },
+   "second half": {
+    "class places": {
+     "share": 0.0,
+     "values": 766,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 0,
+     "variables marked": 1469,
+     "variables that are exactly a value": 0.0
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.536,
+    "sentences with a unit": 0.824,
+    "units of either kind": {
+     "share": 0.013,
+     "values": 766,
+     "values inside a longer variable": 0.065,
+     "values that are exactly one variable": 10,
+     "variables marked": 5130,
+     "variables that are exactly a value": 0.002
+    },
+    "words under a unit": 0.505
+   },
+   "seconds": 20.7,
+   "sentences that could be laid out in more than one way": 0,
+   "settings": {
+    "alpha": 0.01,
+    "context size": 6,
+    "coverage": 0.65,
+    "eta": 0.9
+   }
+  },
+  "eta 0.9, alpha 0.1, context 3, coverage 0.65": {
+   "all sentences": {
+    "class places": {
+     "share": 0.142,
+     "values": 1388,
+     "values inside a longer variable": 0.023,
+     "values that are exactly one variable": 197,
+     "variables marked": 9509,
+     "variables that are exactly a value": 0.021
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.877,
+    "sentences with a unit": 0.907,
+    "units of either kind": {
+     "share": 0.317,
+     "values": 1388,
+     "values inside a longer variable": 0.202,
+     "values that are exactly one variable": 440,
+     "variables marked": 18999,
+     "variables that are exactly a value": 0.023
+    },
+    "words under a unit": 0.655
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.264,
+     "exactly one unit": 0.295,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.163,
+     "exactly one unit": 0.322,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.115,
+     "exactly one unit": 0.285,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.027,
+     "exactly one unit": 0.048,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.107,
+     "exactly one unit": 0.445,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.284,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.172,
+     "values": 622,
+     "values inside a longer variable": 0.023,
+     "values that are exactly one variable": 107,
+     "variables marked": 4655,
+     "variables that are exactly a value": 0.023
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.883,
+    "sentences with a unit": 0.917,
+    "units of either kind": {
+     "share": 0.367,
+     "values": 622,
+     "values inside a longer variable": 0.204,
+     "values that are exactly one variable": 228,
+     "variables marked": 9378,
+     "variables that are exactly a value": 0.024
+    },
+    "words under a unit": 0.659
+   },
+   "grammar": {
+    "class members": 705,
+    "class places of one word": 0.771,
+    "classes": 146,
+    "classes with a pattern among their members": 63,
+    "largest class": 25,
+    "patterns": 230,
+    "patterns with a class inside": 152,
+    "units used in a sentence": 376
+   },
+   "second half": {
+    "class places": {
+     "share": 0.117,
+     "values": 766,
+     "values inside a longer variable": 0.023,
+     "values that are exactly one variable": 90,
+     "variables marked": 4854,
+     "variables that are exactly a value": 0.019
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.87,
+    "sentences with a unit": 0.897,
+    "units of either kind": {
+     "share": 0.277,
+     "values": 766,
+     "values inside a longer variable": 0.2,
+     "values that are exactly one variable": 212,
+     "variables marked": 9621,
+     "variables that are exactly a value": 0.022
+    },
+    "words under a unit": 0.651
+   },
+   "seconds": 44.7,
+   "sentences that could be laid out in more than one way": 0,
+   "settings": {
+    "alpha": 0.1,
+    "context size": 3,
+    "coverage": 0.65,
+    "eta": 0.9
+   }
+  },
+  "eta 0.9, alpha 0.1, context 4, coverage 0.65": {
+   "all sentences": {
+    "class places": {
+     "share": 0.182,
+     "values": 1388,
+     "values inside a longer variable": 0.003,
+     "values that are exactly one variable": 253,
+     "variables marked": 8080,
+     "variables that are exactly a value": 0.031
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.817,
+    "sentences with a unit": 0.889,
+    "units of either kind": {
+     "share": 0.306,
+     "values": 1388,
+     "values inside a longer variable": 0.207,
+     "values that are exactly one variable": 425,
+     "variables marked": 16614,
+     "variables that are exactly a value": 0.026
+    },
+    "words under a unit": 0.633
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.458,
+     "exactly one unit": 0.479,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.075,
+     "exactly one unit": 0.233,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.218,
+     "exactly one unit": 0.442,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.041,
+     "exactly one unit": 0.048,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.079,
+     "exactly one unit": 0.255,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.012,
+     "exactly one unit": 0.222,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.212,
+     "values": 622,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 132,
+     "variables marked": 4087,
+     "variables that are exactly a value": 0.032
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.842,
+    "sentences with a unit": 0.903,
+    "units of either kind": {
+     "share": 0.342,
+     "values": 622,
+     "values inside a longer variable": 0.201,
+     "values that are exactly one variable": 213,
+     "variables marked": 8300,
+     "variables that are exactly a value": 0.026
+    },
+    "words under a unit": 0.634
+   },
+   "grammar": {
+    "class members": 600,
+    "class places of one word": 0.77,
+    "classes": 130,
+    "classes with a pattern among their members": 54,
+    "largest class": 37,
+    "patterns": 232,
+    "patterns with a class inside": 144,
+    "units used in a sentence": 362
+   },
+   "second half": {
+    "class places": {
+     "share": 0.158,
+     "values": 766,
+     "values inside a longer variable": 0.005,
+     "values that are exactly one variable": 121,
+     "variables marked": 3993,
+     "variables that are exactly a value": 0.03
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.792,
+    "sentences with a unit": 0.876,
+    "units of either kind": {
+     "share": 0.277,
+     "values": 766,
+     "values inside a longer variable": 0.211,
+     "values that are exactly one variable": 212,
+     "variables marked": 8314,
+     "variables that are exactly a value": 0.025
+    },
+    "words under a unit": 0.632
+   },
+   "seconds": 43.7,
+   "sentences that could be laid out in more than one way": 6,
+   "settings": {
+    "alpha": 0.1,
+    "context size": 4,
+    "coverage": 0.65,
+    "eta": 0.9
+   }
+  },
+  "eta 0.9, alpha 0.1, context 5, coverage 0.65": {
+   "all sentences": {
+    "class places": {
+     "share": 0.004,
+     "values": 1388,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 6,
+     "variables marked": 4469,
+     "variables that are exactly a value": 0.001
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.601,
+    "sentences with a unit": 0.871,
+    "units of either kind": {
+     "share": 0.137,
+     "values": 1388,
+     "values inside a longer variable": 0.187,
+     "values that are exactly one variable": 190,
+     "variables marked": 12896,
+     "variables that are exactly a value": 0.015
+    },
+    "words under a unit": 0.575
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.167,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.024,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.014,
+     "exactly one unit": 0.319,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.173,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.006,
+     "values": 622,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 4,
+     "variables marked": 2221,
+     "variables that are exactly a value": 0.002
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.609,
+    "sentences with a unit": 0.883,
+    "units of either kind": {
+     "share": 0.162,
+     "values": 622,
+     "values inside a longer variable": 0.203,
+     "values that are exactly one variable": 101,
+     "variables marked": 6413,
+     "variables that are exactly a value": 0.016
+    },
+    "words under a unit": 0.577
+   },
+   "grammar": {
+    "class members": 177,
+    "class places of one word": 0.815,
+    "classes": 62,
+    "classes with a pattern among their members": 25,
+    "largest class": 10,
+    "patterns": 236,
+    "patterns with a class inside": 79,
+    "units used in a sentence": 298
+   },
+   "second half": {
+    "class places": {
+     "share": 0.003,
+     "values": 766,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 2,
+     "variables marked": 2248,
+     "variables that are exactly a value": 0.001
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.593,
+    "sentences with a unit": 0.86,
+    "units of either kind": {
+     "share": 0.116,
+     "values": 766,
+     "values inside a longer variable": 0.174,
+     "values that are exactly one variable": 89,
+     "variables marked": 6483,
+     "variables that are exactly a value": 0.014
+    },
+    "words under a unit": 0.574
+   },
+   "seconds": 28.9,
+   "sentences that could be laid out in more than one way": 0,
+   "settings": {
+    "alpha": 0.1,
+    "context size": 5,
+    "coverage": 0.65,
+    "eta": 0.9
+   }
+  },
+  "eta 0.9, alpha 0.1, context 6, coverage 0.65": {
+   "all sentences": {
+    "class places": {
+     "share": 0.0,
+     "values": 1388,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 0,
+     "variables marked": 2530,
+     "variables that are exactly a value": 0.0
+    },
+    "sentences": 3873,
+    "sentences with a class place": 0.489,
+    "sentences with a unit": 0.86,
+    "units of either kind": {
+     "share": 0.095,
+     "values": 1388,
+     "values inside a longer variable": 0.123,
+     "values that are exactly one variable": 132,
+     "variables marked": 11271,
+     "variables that are exactly a value": 0.012
+    },
+    "words under a unit": 0.56
+   },
+   "by kind": {
+    "city": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.043,
+     "values": 349
+    },
+    "cuisine": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.167,
+     "values": 227
+    },
+    "date": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.024,
+     "values": 165
+    },
+    "restaurant_name": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.0,
+     "values": 146
+    },
+    "time": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.145,
+     "values": 420
+    },
+    "title": {
+     "exactly one class place": 0.0,
+     "exactly one unit": 0.173,
+     "values": 81
+    }
+   },
+   "first half": {
+    "class places": {
+     "share": 0.0,
+     "values": 622,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 0,
+     "variables marked": 1250,
+     "variables that are exactly a value": 0.0
+    },
+    "sentences": 1936,
+    "sentences with a class place": 0.502,
+    "sentences with a unit": 0.868,
+    "units of either kind": {
+     "share": 0.114,
+     "values": 622,
+     "values inside a longer variable": 0.133,
+     "values that are exactly one variable": 71,
+     "variables marked": 5587,
+     "variables that are exactly a value": 0.013
+    },
+    "words under a unit": 0.56
+   },
+   "grammar": {
+    "class members": 60,
+    "class places of one word": 0.887,
+    "classes": 27,
+    "classes with a pattern among their members": 7,
+    "largest class": 4,
+    "patterns": 250,
+    "patterns with a class inside": 47,
+    "units used in a sentence": 277
+   },
+   "second half": {
+    "class places": {
+     "share": 0.0,
+     "values": 766,
+     "values inside a longer variable": 0.0,
+     "values that are exactly one variable": 0,
+     "variables marked": 1280,
+     "variables that are exactly a value": 0.0
+    },
+    "sentences": 1937,
+    "sentences with a class place": 0.476,
+    "sentences with a unit": 0.852,
+    "units of either kind": {
+     "share": 0.08,
+     "values": 766,
+     "values inside a longer variable": 0.115,
+     "values that are exactly one variable": 61,
+     "variables marked": 5684,
+     "variables that are exactly a value": 0.011
+    },
+    "words under a unit": 0.559
+   },
+   "seconds": 21.4,
+   "sentences that could be laid out in more than one way": 0,
+   "settings": {
+    "alpha": 0.1,
+    "context size": 6,
+    "coverage": 0.65,
+    "eta": 0.9
+   }
+  }
+ },
+ "sentences": 3873,
+ "setting picked on the first half": "eta 0.9, alpha 0.1, context 4, coverage 0.65",
+ "the first setting madios's description names": "eta 0.9, alpha 0.01, context 5, coverage 0.65",
+ "the paper's setting": "eta 0.6, alpha 0.01, context 5, coverage 0.65",
+ "values": 1388
+}
