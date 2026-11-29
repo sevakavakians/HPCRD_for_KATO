@@ -103,7 +103,7 @@ def evidence(shape, total, alpha0):
 
 class Grammar:
     def __init__(self, alpha0=1.0, weight=1.0, lexical_merging=False, single_chunks=False, longest_chunk=None,
-                 symbol_cost='log(N+1)', wide=False, lowest=8):
+                 symbol_cost='log(N+1)', wide=False, lowest=8, blind_merges=True):
         """`lexical_merging`: may a nonterminal that stands for a terminal be merged. The thesis kept
         terminals and their nonterminals one to one for the formal languages (4.5.1): False.
         `single_chunks`: may a single nonterminal be chunked, which the thesis allowed there: it is how
@@ -115,11 +115,15 @@ class Grammar:
         pairs that make nothing the same, the ones that can cost least: the `lowest` least-used
         nonterminals of one production with each other, every nonterminal of several productions with
         the least-used of those, and those of several productions with each other. A pair that would
-        make two productions the same only by changing two or more symbols at once is scored as (b)."""
+        make two productions the same only by changing two or more symbols at once is scored as (b).
+        `blind_merges`: not the thesis's, and on unless turned off. False leaves out every merge of two
+        nonterminals that nothing in the grammar brings together: no two productions differ in just
+        that place, they share no production, neither is the other's. It is here to measure what such
+        merges do; the published search has no such limit."""
         self.alpha0, self.weight = alpha0, weight
         self.lexical_merging, self.single_chunks, self.longest_chunk = lexical_merging, single_chunks, longest_chunk
         self.symbol_cost = symbol_cost
-        self.wide, self.lowest = wide, lowest
+        self.wide, self.lowest, self.blind_merges = wide, lowest, blind_merges
         self.holes = {}                 # (lhs, a run with one place left open) -> the symbols seen at that place
         self.near = Counter()           # pair of nonterminals -> the places and productions that bring them together
         self.repeated = set()           # runs that stand twice or more
@@ -141,6 +145,7 @@ class Grammar:
         self.terms = {}                 # nonterminal -> its evidence, when worked out
         self.made = 0                   # chunks named so far
         self.steps = []                 # the steps taken: ('merge', x, y, kept) or ('chunk', run, name)
+        self.blind = 0                  # merges of two nonterminals that nothing in the grammar brought together
 
     # -- the grammar's parts ------------------------------------------------------------------
     def names(self):
@@ -184,8 +189,7 @@ class Grammar:
                 self.runs[run] += n
                 if self.runs[run] > 1:
                     self.repeated.add(run)
-            if self.wide:
-                self._near(lhs, rhs, +1)
+            self._near(lhs, rhs, +1)
         self._count(lhs, productions[rhs], +1)
 
     def _remove(self, lhs, rhs):
@@ -207,8 +211,7 @@ class Grammar:
                 self.repeated.discard(run)
             if not self.runs[run]:
                 del self.runs[run]
-        if self.wide:
-            self._near(lhs, rhs, -1)
+        self._near(lhs, rhs, -1)
         return count
 
     def _pair(self, x, y):
@@ -274,7 +277,7 @@ class Grammar:
 
     def copy(self):
         other = Grammar(self.alpha0, self.weight, self.lexical_merging, self.single_chunks, self.longest_chunk,
-                        self.symbol_cost, self.wide, self.lowest)
+                        self.symbol_cost, self.wide, self.lowest, self.blind_merges)
         other.rules = {lhs: dict(productions) for lhs, productions in self.rules.items()}
         other.words = {lhs: dict(words) for lhs, words in self.words.items()}
         other.order = dict(self.order)
@@ -295,6 +298,7 @@ class Grammar:
         other.terminals = Counter(self.terminals)
         other.terms = dict(self.terms)
         other.steps = list(self.steps)
+        other.blind = self.blind
         return other
 
     def restore(self, other):
@@ -422,6 +426,7 @@ class Grammar:
         if not self.may_merge(x, y):
             raise ValueError(f"not a merge: {x}, {y}")
         z, gone, changed = self._merged(x, y)
+        self.blind += self._pair(x, y) not in self.near
         moved = []
         for lhs in sorted(changed, key=self.order.get):
             for (old_lhs, old), new in sorted(changed[lhs].items(), key=lambda item: self._key(item[0])):
@@ -523,6 +528,8 @@ class Grammar:
         names = sorted(self.names(), key=self.order.get)
         if not self.lexical_merging:
             names = [name for name in names if name not in self.words]
+        if not self.blind_merges:
+            return sorted((pair for pair in self.near if self.may_merge(*pair)), key=lambda pair: (self.order[pair[0]], self.order[pair[1]]))
         return [(x, y) for i, x in enumerate(names) for y in names[i + 1:]]
 
     def candidates(self):
@@ -586,6 +593,8 @@ class Grammar:
             tried.add(pair)
             if change is not None:
                 out.append((change, 'merge', pair))
+        if not self.blind_merges:
+            return out
         gain = -self.weight * (self.bits(self.symbols, self.size() - 1, self.lexical) - self.description_length())
         names = self.names()
         single = sorted((name for name in names if self.fan[name] == 1), key=lambda name: (self.total[name], self.order[name]))

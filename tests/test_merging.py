@@ -48,8 +48,7 @@ def audit(g):
     assert g.uses == uses and g.heads == heads
     assert {run: n for run, n in g.runs.items() if n} == dict(runs)
     assert g.repeated == {run for run, n in runs.items() if n > 1}
-    if g.wide:
-        assert g.holes == holes and dict(g.near) == dict(near)
+    assert g.holes == holes and dict(g.near) == dict(near)
     fan, total, shape = Counter(), Counter(), {}
     for lhs, found in list(g.rules.items()) + list(g.words.items()):
         for count in found.values():
@@ -274,6 +273,7 @@ def test_the_best_chunk_is_the_best_of_all_chunks():
 def test_merging_finds_values_that_stand_in_the_same_place():
     g = grammar_of(corpus(), lexical_merging=True, longest_chunk=6)
     g.climb(lookahead=2)
+    assert g.blind == 0                                           # every merge here joined two that shared a place
     classes = [set(g.words[name]) for name in g.names() if len(g.words.get(name, ())) > 1]
     assert {'rome', 'oslo', 'lima', 'bonn', 'kiev', 'doha'} in classes
     assert {'monday', 'friday', 'sunday'} in classes
